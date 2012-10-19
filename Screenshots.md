@@ -12,4 +12,4 @@
 
 ## Default Screen
 <a href="images/horizontal.png"><img src="images/horizontal.png" width="256" align="top" alt="Default"></a>
-<p> Hier kommt dann der ganze Text</p>
+Hier kommt dann der ganze Text
