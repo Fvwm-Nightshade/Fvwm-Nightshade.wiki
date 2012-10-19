@@ -1,12 +1,12 @@
 <table width="100%">
     <tr>
-        <td><p><a href="Home" title="Home">Home</a></p></td>
-        <td><p><a href="News" title="News">News</a></p></td>
-        <td><p><a href="Screenshots" title="Screenshots">Screenshots</a></p></td>
-        <td><p><a href="Downloads" title="Downloads">Downloads</a></p></td>
-        <td><p><a href="Documentation/Documentation" title="Documentation">Documentation</a></p></td>
-        <td><p><a href="Community" title="Community">Community</a></p></td>
-        <td><p><a href="Get-Involved" title="Get Involved">Get Involved</a></p></td>
+        <td><a href="Home" title="Home">Home</a></td>
+        <td><a href="News" title="News">News</a></td>
+        <td><a href="Screenshots" title="Screenshots">Screenshots</a></td>
+        <td><a href="Downloads" title="Downloads">Downloads</a></td>
+        <td><a href="Documentation/Documentation" title="Documentation">Documentation</a></td>
+        <td><a href="Community" title="Community">Community</a></td>
+        <td><a href="Get-Involved" title="Get Involved">Get Involved</a></td>
     </tr>
 </table>
 
