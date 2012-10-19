@@ -1,6 +1,6 @@
 <table width="100%">
     <tr>
-        <td><span style="font-weight:bold; font-size:200%"><p><a href="/Home" title="Home">Home</a></p></span></td>
+        <td><span style="font-size:200%"><p><a href="/Home" title="Home">Home</a></p></span></td>
         <td><p><a href="/News" title="News">News</a></p></td>
         <td><p><a href="/Screenshots" title="Screenshots">Screenshots</a></p></td>
         <td><p><a href="/Downloads" title="Downloads">Downloads</a></p></td>
