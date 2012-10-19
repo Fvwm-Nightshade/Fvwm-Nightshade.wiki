@@ -10,7 +10,6 @@
     </tr>
 </table>
 
-
 ## What is Fvwm-Nightshade?
 First of all what is it not - it is not a new desktop and it is not a standalone application. So what is it then?
 It is a lightweight but feature rich and good looking configuration of [Fvwm](http://www.fvwm.org "Fvwm"). It contains many useful things to make work and life easier with a flavour of a modern desktop.
