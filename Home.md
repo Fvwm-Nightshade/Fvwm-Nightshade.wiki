@@ -1,7 +1,6 @@
-<h1>
 <table width="100%" height="15px">
     <tr>
-        <td><p><a href="/Home" title="Home">Home</a></p></td>
+        <td><h1><p><a href="/Home" title="Home">Home</a></p></h1></td>
         <td><p><a href="/News" title="News">News</a></p></td>
         <td><p><a href="/Screenshots" title="Screenshots">Screenshots</a></p></td>
         <td><p><a href="/Downloads" title="Downloads">Downloads</a></p></td>
@@ -10,7 +9,7 @@
         <td><p><a href="/Get-Involved" title="Get Involved">Get Involved</a></p></td>
     </tr>
 </table>
-</h1>
+
 
 ## What is Fvwm-Nightshade?
 First of all what is it not - it is not a new desktop and it is not a standalone application. So what is it then?
