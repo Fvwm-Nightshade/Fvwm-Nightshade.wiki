@@ -1,3 +1,3 @@
 ## Default Screen
-<a href="horizontal.png"><img src="horizontal.png" width="256" vspace="10" hspace="700"  align="left" alt="Default"></a>
-Hier kommt Text
+<a href="horizontal.png"><img src="horizontal.png" width="256" vspace="10" hspace="70"  align="left" alt="Default"></a>
+<p> Hier kommt dann der ganze Text</p>
