@@ -1,7 +1,6 @@
-<H2>
 <table width="100%">
     <tr>
-        <td><p><a href="/Home" title="Home">Home</a></p></td>
+        <td><H2><p><a href="/Home" title="Home">Home</a></p></H2></td>
         <td><p><a href="/News" title="News">News</a></p></td>
         <td><p><a href="/Screenshots" title="Screenshots">Screenshots</a></p></td>
         <td><p><a href="/Downloads" title="Downloads">Downloads</a></p></td>
@@ -10,4 +9,3 @@
         <td><p><a href="/Get-Involved" title="Get Involved">Get Involved</a></p></td>
     </tr>
 </table>
-</H2>
