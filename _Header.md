@@ -1,6 +1,7 @@
-<table width="100%">
+
+<table width="100%" frame="void">
     <tr>
-        <td width="50%"><p><a href="/Home" title="Home">Home</a></p></td>
+        <td cellpadding="100"><p><a href="/Home" title="Home">Home</a></p></td>
         <td><p><a href="/News" title="News">News</a></p></td>
         <td><p><a href="/Screenshots" title="Screenshots">Screenshots</a></p></td>
         <td><p><a href="/Downloads" title="Downloads">Downloads</a></p></td>
