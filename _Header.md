@@ -4,7 +4,7 @@
         <td><span style="font-weight:bold; font-size:200%"><p><a href="/News" title="News">News</a></p></span></td>
         <td><span style="font-weight:bold; font-size:200%"><p><a href="/Screenshots" title="Screenshots">Screenshots</a></p></span></td>
         <td><span style="font-weight:bold; font-size:200%"><p><a href="/Downloads" title="Downloads">Downloads</a></p></span></td>
-        <td><span style="font-weight:bold; font-size:200%"><p><a href="/Documentation" title="Documentation">Documentation</a></p></span></td>
+        <td><span style="font-weight:bold; font-size:200%"><p><a href="/Documentation/Documentation" title="Documentation">Documentation</a></p></span></td>
         <td><span style="font-weight:bold; font-size:200%"><p><a href="/Comunity" title="Comunity">Comunity</a></p></span></td>
         <td><span style="font-weight:bold; font-size:200%"><p><a href="/Get-Involved" title="Get Involved">Get Involved</a></p></span></td>
     </tr>
