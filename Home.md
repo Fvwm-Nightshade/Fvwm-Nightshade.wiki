@@ -1,4 +1,4 @@
-<table width="100%">
+<table width="100%" height="15px">
     <tr>
         <td><p><a href="/Home" title="Home">Home</a></p></td>
         <td><p><a href="/News" title="News">News</a></p></td>
