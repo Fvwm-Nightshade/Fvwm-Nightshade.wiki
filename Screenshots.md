@@ -1,2 +1,2 @@
 ## Default Screen
-[[images/Horizontal.png]]
+[[/images/Horizontal.png]]
