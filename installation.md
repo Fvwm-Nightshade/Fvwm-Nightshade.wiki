@@ -13,7 +13,8 @@
 * [Common](Dokumentation "Common usage of Fvwm-Nightshade")
 * Installation
 <ul>
-<li><a name="Dependencies" href="#Dependencies">Dependencies</a></li>
+    <li><a name="Dependencies" href="#Dependencies">Dependencies</a></li>
+    <li><a name="InstallFvwm" href="#InstallFvwm">Installing Fvwm</a></li>
 </ul>
 
 ***
@@ -47,7 +48,7 @@ We have divided them into 3 groups:
 *  **qtconfig for qt3/4** (Qt style changer)
 *  **xneurs** (tool to change all around keyboard like language, layout, etc)
 
-## Step 1
+<h2><a name="InstallFvwm">Installing Fvwm</a></h2>
 Firs of all you have to install Fvwm. We **strongly recommend** version >= 2.6.6 because the menu creation is fully functional here.
 
 1. Get latest Fvwm
