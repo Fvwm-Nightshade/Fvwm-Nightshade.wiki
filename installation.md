@@ -15,6 +15,8 @@
 <ul>
     <li><a href="#Dependencies">Dependencies</a></li>
     <li><a href="#InstallFvwm">Step 1: Installing Fvwm</a></li>
+    <li><a href="#InstallOther">Step 1: Installing Others</a></li>
+    <li><a href="#InstallFNS">Step 1: Installing Fvwm-Nightshade</a></li>
 </ul>
 
 ***
