@@ -26,7 +26,7 @@ We have divided them into 3 groups:
 ### Required - *absolutely needed for proper work*
 *  **Fvwm >= 2.6.6** (compiled with all features. 2.6.6 is the CVS version - status: 10.2012)
 *  **python-xdg** (for menu creation with fvwm-menu-desktop)
-    xterm (for some functions like displaying man pages, tailing .xsession-errors, …)
+*  **xterm** (for some functions like displaying man pages, tailing .xsession-errors, …)
 *  **conky** (for clock/date, cpu graph)
 *  **xscreensaver** (for locking desk, screensaver)
 *  **eterm** (contains Esetroot for displaying wallpaper)
