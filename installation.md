@@ -60,7 +60,9 @@ Firs of all you have to install Fvwm. We **strongly recommend** version >= 2.6.6
     * Do the Initial Setup
     * Checking Out Source Code:
 
-        ```cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm```
+        ```
+           cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
+        ```
 
 2. Prepare source code
   * rpm:
