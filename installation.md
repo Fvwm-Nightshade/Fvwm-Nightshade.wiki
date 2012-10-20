@@ -124,12 +124,10 @@ If you want some packages from recommended and useful install them also.
 <h2><a name="InstallFNS">Step 3: Installing Fvwm-Nightshade</a></h2>
 We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
 
-1. download package from >https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop>
+1. download package from <https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop>
 2. unpack it and switch into the expanded directory
 
-  <pre>
   *Remark*: don't use file-roller because the tool cannot handle unix rights in zip files. Use **unzip** instead.
-  </pre>
 
 3. Fvwm-Nightshade will be installed to /usr/local by default. So root permissions are required. Run
 
