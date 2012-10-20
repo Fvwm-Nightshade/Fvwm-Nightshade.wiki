@@ -12,15 +12,15 @@
 
 ## What is Fvwm-Nightshade?
 First of all what is it not - it is not a new desktop and it is not a standalone application. So what is it then?
-It is a lightweight but feature rich and good looking configuration of [Fvwm](http://www.fvwm.org "Fvwm"). It contains many useful things to make work and life easier with a flavour of a modern desktop.
+It is a lightweight but feature rich and good looking configuration of [Fvwm](http://www.fvwm.org "Fvwm"). It contains many useful things to make work and life easier with a flavor of a modern desktop.
 
 ## Features
 
 * Different layouts which fits automatically for any desktop resolution:
-  * Horizontal (Top & Bottom) 
-  * Vertical (Left & Right)
-  * G2like
-* Different themes/decors (Default, Ambience, Tribal and Air) which adapt automatically for any resolution. Can be changed  on the fly without restart.
+  * Horizontal (Top) 
+  * Vertical (Right)
+  * G2like (Top & Bottom)
+* Different themes/decors (Default, Ambience, Tribal and Air) which adapt automatically for any resolution. Can changed  on the fly without restart.
 * 4 virtual desktop pages
 * Taskbar to show running apps per page
 * Create thumbs with mini icon and name for iconified applications instead of their icons
