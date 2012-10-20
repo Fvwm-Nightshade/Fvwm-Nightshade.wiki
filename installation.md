@@ -52,7 +52,7 @@ We have divided them into 3 groups:
 First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.6 because the menu creation is fully functional here.
 
 1. Get latest Fvwm
-* from distribution if available (mostly not)
+    * from distribution if available (mostly not)
 
     * from Fvwm homepage
         * open http://www.fvwm.org/download/ and download latest release
