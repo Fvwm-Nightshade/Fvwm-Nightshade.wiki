@@ -53,12 +53,11 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
 
 1. Get latest Fvwm
     * from distribution if available (mostly not)
-
     * from Fvwm homepage
-        * open http://www.fvwm.org/download/ and download latest release
+        * open <http://www.fvwm.org/download/> and download latest release
         * unpack it
     * from Fvwm CVS (recommended)
-        * Open http://www.fvwm.org/documentation/dev_cvs.php
+        * Open <http://www.fvwm.org/documentation/dev_cvs.php>
         * Do the Initial Setup
         * Checking Out Source Code:
 
@@ -68,12 +67,11 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
 
 2. Prepare source code
     * rpm:
-        * follow instructions under http://www.fvwm.org/documentation/dev_creating_rpms.php
-            * about rpm-dist:
-        unfortunatelly it doesn't work at the moment. You've to fix the following:
-        - rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in
-        - add in configure.ac after line 1766:
-          bin/fvwm-menu-desktop-config.fpl
+        * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php>
+            * about rpm-dist: unfortunatelly it doesn't work at the moment. You've to fix the following:
+                * rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in
+                * add in configure.ac after line 1766:
+                ```bin/fvwm-menu-desktop-config.fpl```
 
 
 
