@@ -12,12 +12,12 @@
 
 * [Common](Dokumentation "Common usage of Fvwm-Nightshade")
 * Installation
-    * Dependencies
+    * [Dependencies][1]
 
 ***
 Fvwm-Nightshade is based on Fvwm but for full functionality you have to install more than Fvwm. Below all dependencies are listed
 
-## Dependencies
+[1]## Dependencies
 We have divided them into 3 groups:
 
 ### Required - *absolutely needed for proper work*
