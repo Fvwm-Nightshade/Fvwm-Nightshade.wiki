@@ -10,7 +10,7 @@
     </tr>
 </table>
 
-* [Common](/Dokumentation "Common usage of Fvwm-Nightshade")
+* [Common](wiki/Dokumentation "Common usage of Fvwm-Nightshade")
 * Installation
 <ul>
     <li><a href="#Dependencies">Dependencies</a></li>
