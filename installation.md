@@ -10,5 +10,56 @@
     </tr>
 </table>
 
-* Common
+* [Common](Dokumentation "Common usage of Fvwm-Nightshade")
 * [Installation](Installation "How to install Fvwm-Nightshade")
+
+***
+Fvwm-Nightshade is based on Fvwm but for full functionality you have to install more than Fvwm. Below all dependencies are listed
+
+## Dependencies
+We have divided them into 3 groups:
+
+### Required - absolutely needed for proper work
+*  **Fvwm >= 2.6.6** (compiled with all features. 2.6.6 is the CVS version - status: 10.2012)
+*  **python-xdg** (for menu creation with fvwm-menu-desktop)
+    xterm (for some functions like displaying man pages, tailing .xsession-errors, …)
+*  **conky** (for clock/date, cpu graph)
+*  **xscreensaver** (for locking desk, screensaver)
+*  **eterm** (contains Esetroot for displaying wallpaper)
+*  **imagemagick** (needed for thumbnailing, menu icons, …)
+    librsvg2-bin (fvwm-menu-desktop need this library to convert svg icons)
+*  **stalonetray** (needed for the Systemtray)
+*  **cpufreq** (nedded for the Governor tool to control cpu states)
+
+### Recommended - important but indispensable to life
+*  **gnomes network manager** (to have a network controlling tool resides in the systray)
+*  **wm-icons** (shows special window manager icons in the menu)
+*  **Volume Icon** (volume control in the systray)
+
+### Useful - nice to have
+*  **fdpowermon** (important for notebooks - shows the battery state)
+*  **bluetooth-applet** (shows the bluetooth state in the systray)
+*  **pm-utils** (needed for suspend and hibernate)
+*  **LxApearance** (makes it easily possible to change Gtk application styles)
+*  **qtconfig for qt3/4** (Qt style changer)
+*  **xneurs** (tool to change all around keyboard like language, layout, etc)
+
+## Step 1
+Firs of all you have to install Fvwm. We **strongly recommend** version >= 2.6.6 because the menu creation is fully functional here.
+
+1. Get latest Fvwm
+   * from distribution if available
+   b. from Fvwm homepage
+    - open http://www.fvwm.org/download/ and download latest release
+    - unpack it
+   c. from Fvwm CVS:
+    - Open http://www.fvwm.org/documentation/dev_cvs.php
+    - Do the Initial Setup
+    - Checking Out Source Code:
+       cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
+
+
+
+
+
+
