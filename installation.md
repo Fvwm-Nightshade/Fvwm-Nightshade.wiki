@@ -17,7 +17,7 @@
 ***
 Fvwm-Nightshade is based on Fvwm but for full functionality you have to install more than Fvwm. Below all dependencies are listed
 
-## Dependencies
+<h2><a name="Dependencies" href="#Dependencies">Dependencies</a></h2>
 We have divided them into 3 groups:
 
 ### Required - *absolutely needed for proper work*
@@ -28,7 +28,7 @@ We have divided them into 3 groups:
 *  **xscreensaver** (for locking desk, screensaver)
 *  **eterm** (contains Esetroot for displaying wallpaper)
 *  **imagemagick** (needed for thumbnailing, menu icons, …)
-    librsvg2-bin (fvwm-menu-desktop need this library to convert svg icons)
+*  **librsvg2-bin** (fvwm-menu-desktop need this library to convert svg icons)
 *  **stalonetray** (needed for the Systemtray)
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
 
