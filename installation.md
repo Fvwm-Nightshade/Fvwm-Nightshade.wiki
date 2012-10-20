@@ -61,18 +61,75 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
         * Do the Initial Setup
         * Checking Out Source Code:
 
-        ```
-           cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
-        ```
+          ```
+          $ cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
+          ```
 
 2. Prepare source code
-    * rpm:
+    * for rpm:
         * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php>
-            * about rpm-dist: unfortunatelly it doesn't work at the moment. You've to fix the following:
-                * rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in
-                * add in configure.ac after line 1766:
-                ```bin/fvwm-menu-desktop-config.fpl```
+        
+          ```
+          unfortunatelly rpm-dist doesn't work at the moment. You've to fix the following:
+                - rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in
+                - add in configure.ac after line 1766: bin/fvwm-menu-desktop-config.fpl
+          ```
+    * Building the Tree
 
+        ```
+        $ utils/configure_dev.sh
+        ```
+
+3. Install all needed dev libs
+    * deb:
+        * mostly the libs in braces in the "no" lines at the end of the configure call
+        * also package libXt-dev if X11/Intrinsic.h not found while make
+    * rpm:
+        * for full list see <http://www.fvwm.org/documentation/dev_creating_rpms.php>
+
+4. Compile Fvwm
+    * run
+
+      ```
+      $ ./configure --prefix=/usr
+      ```
+    * create deb package:
+
+      ```
+      $ make deb-inplace
+      ```
+    * create rpm package:
+
+      ```
+      $ make rpm-dist
+      ```
+
+5. Install Fvwm
+
+<h2><a name="InstallOthers">Step 2: Installing Others</a></h2>
+It is now time to install the rest of the required packages
+* **python-xdg** (normally installed on most systems)
+* **xterm** (normally installed with xserver but some distributions swapped it out
+         in a seperate package)
+* **conky**
+* **xscreensaver**
+* **eterm** (not in all distributions available. See Tips)
+* **imagemagick**
+* **stalonetray** (not in all distributions available. See Tips)
+
+If you want some packages from recommended and useful install them also.
+
+<h2><a name="InstallFNS">Step 3: Installing Fvwm-Nightshade</a></h2>
+We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
+
+1. download package from >https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop>
+2. unpack it and switch into the expanded directory
+
+  ```
+  *Remark*: don't use file-roller because the tool cannot handle unix rights in zip files. Use **unzip** instead.
+  ```
+
+3. Fvwm-Nightshade will be installed to /usr/local by default. So root permissions are required. Run
 
 
 
