@@ -20,7 +20,7 @@
 ***
 Fvwm-Nightshade is based on Fvwm but for full functionality you have to install more than Fvwm. Below all dependencies are listed
 
-<h2><a name="Dependencies">Dependencies</a></h2>
+<h2><a name="#Dependencies">Dependencies</a></h2>
 We have divided them into 3 groups:
 
 ### Required - *absolutely needed for proper work*
@@ -48,7 +48,7 @@ We have divided them into 3 groups:
 *  **qtconfig for qt3/4** (Qt style changer)
 *  **xneurs** (tool to change all around keyboard like language, layout, etc)
 
-<h2><a name="InstallFvwm">Installing Fvwm</a></h2>
+<h2><a name="#InstallFvwm">Installing Fvwm</a></h2>
 Firs of all you have to install Fvwm. We **strongly recommend** version >= 2.6.6 because the menu creation is fully functional here.
 
 1. Get latest Fvwm
