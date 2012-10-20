@@ -1,155 +1,40 @@
 <table width="100%">
     <tr>
-        <td><a href="Home" title="Home">Home</a></td>
-        <td><a href="News" title="News">News</a></td>
-        <td><a href="Screenshots" title="Screenshots">Screenshots</a></td>
-        <td><a href="Downloads" title="Downloads">Downloads</a></td>
-        <td><a href="Documentation" title="Documentation">Documentation</a></td>
-        <td><a href="Community" title="Community">Community</a></td>
-        <td><a href="Get-Involved" title="Get Involved">Get Involved</a></td>
+        <td><a href="wiki/Home" title="Home">Home</a></td>
+        <td><a href="wiki/News" title="News">News</a></td>
+        <td><a href="wiki/Screenshots" title="Screenshots">Screenshots</a></td>
+        <td><a href="wiki/Downloads" title="Downloads">Downloads</a></td>
+        <td><a href="wiki/Documentation" title="Documentation">Documentation</a></td>
+        <td><a href="wiki/Community" title="Community">Community</a></td>
+        <td><a href="wiki/Get-Involved" title="Get Involved">Get Involved</a></td>
     </tr>
 </table>
 
-* [Common](Documentation "Common usage of Fvwm-Nightshade")
-* Installation
-<ul>
-    <li><a href="#Dependencies">Dependencies</a></li>
-    <li><a href="#InstallFvwm">Step 1: Installing Fvwm</a></li>
-    <li><a href="#InstallOther">Step 2: Installing Others</a></li>
-    <li><a href="#InstallFNS">Step 3: Installing Fvwm-Nightshade</a></li>
-</ul>
+## What is Fvwm-Nightshade?
+First of all what is it not - it is not a new desktop and it is not a standalone application. So what is it then?
+It is a lightweight but feature rich and good looking configuration of [Fvwm](http://www.fvwm.org "Fvwm"). It contains many useful things to make work and life easier with a flavor of a modern desktop.
 
-***
-Fvwm-Nightshade is based on Fvwm but for full functionality you have to install more than Fvwm. Below all dependencies are listed
+## Features
 
-<h2><a name="Dependencies">Dependencies</a></h2>
-We have divided them into 3 groups:
-
-### Required - *absolutely needed for proper work*
-*  **Fvwm >= 2.6.6** (compiled with all features. 2.6.6 is the CVS version - status: 10.2012)
-*  **python-xdg** (for menu creation with fvwm-menu-desktop)
-*  **xterm** (for some functions like displaying man pages, tailing .xsession-errors, …)
-*  **conky** (for clock/date, cpu graph)
-*  **xscreensaver** (for locking desk, screensaver)
-*  **eterm** (contains Esetroot for displaying wallpaper)
-*  **imagemagick** (needed for thumbnailing, menu icons, …)
-*  **librsvg2-bin** (fvwm-menu-desktop need this library to convert svg icons)
-*  **stalonetray** (needed for the Systemtray)
-*  **cpufreq** (nedded for the Governor tool to control cpu states)
-
-### Recommended - *important but indispensable to life*
-*  **gnomes network manager** (to have a network controlling tool resides in the systray)
-*  **wm-icons** (shows special window manager icons in the menu)
-*  **Volume Icon** (volume control in the systray)
-
-### Useful - *nice to have*
-*  **fdpowermon** (important for notebooks - shows the battery state)
-*  **bluetooth-applet** (shows the bluetooth state in the systray)
-*  **pm-utils** (needed for suspend and hibernate)
-*  **LxApearance** (makes it easily possible to change Gtk application styles)
-*  **qtconfig for qt3/4** (Qt style changer)
-*  **xneurs** (tool to change all around keyboard like language, layout, etc)
-
-<h2><a name="InstallFvwm">Step 1: Installing Fvwm</a></h2>
-First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.6 because the menu creation is fully functional here.
-
-1. Get latest Fvwm
-    * from distribution if available (mostly not)
-    * from Fvwm homepage
-        * open <http://www.fvwm.org/download/> and download latest release
-        * unpack it
-    * from Fvwm CVS (recommended)
-        * Open <http://www.fvwm.org/documentation/dev_cvs.php>
-        * Do the Initial Setup
-        * Checking Out Source Code:
-
-          ```
-          $ cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
-          ```
-
-2. Prepare source code
-    * for rpm:
-        * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php>
-        
-          ```
-          unfortunatelly rpm-dist doesn't work at the moment. You've to fix the following:
-                - rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in
-                - add in configure.ac after line 1766: bin/fvwm-menu-desktop-config.fpl
-          ```
-    * Building the Tree
-
-        ```
-        $ utils/configure_dev.sh
-        ```
-
-3. Install all needed dev libs
-    * deb:
-        * mostly the libs in braces in the "no" lines at the end of the configure call
-        * also package libXt-dev if X11/Intrinsic.h not found while make
-    * rpm:
-        * for full list see <http://www.fvwm.org/documentation/dev_creating_rpms.php>
-
-4. Compile Fvwm
-    * run
-
-      ```
-      $ ./configure --prefix=/usr
-      ```
-    * create deb package:
-
-      ```
-      $ make deb-inplace
-      ```
-    * create rpm package:
-
-      ```
-      $ make rpm-dist
-      ```
-
-5. Install Fvwm
-
-<h2><a name="InstallOthers">Step 2: Installing Others</a></h2>
-It is now time to install the rest of the required packages
-* **python-xdg** (normally installed on most systems)
-* **xterm** (normally installed with xserver but some distributions swapped it out
-         in a seperate package)
-* **conky**
-* **xscreensaver**
-* **eterm** (not in all distributions available. See Tips)
-* **imagemagick**
-* **stalonetray** (not in all distributions available. See Tips)
-
-If you want some packages from recommended and useful install them also.
-
-<h2><a name="InstallFNS">Step 3: Installing Fvwm-Nightshade</a></h2>
-We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
-
-1. download package from <https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop>
-2. unpack it and switch into the expanded directory
-
-  *Remark*: don't use file-roller because the tool cannot handle unix rights in zip files. Use **unzip** instead.
-
-3. Fvwm-Nightshade will be installed to /usr/local by default. So root permissions are required. Run
-
-    ```
-    # make install
-    ```
-
-  If you want to install Fvwm-Nightshade to another directory you can change the prefix:
-
-    ```
-    # make prefix=<other_dir> install
-    ```
-
-    If Fvwm is installed in another directory then /usr/share/fvwm you have to told make where because there are some scripts which have to be installed into Fvwm.
-
-    ```
-    # make fvwm_path=<path_to_fvwm> install
-    ```
-
-Now Fvwm-Nightshade is installed and you can login, change the base settings and enjoy.
-
-    
-    
-    
-    
+* Different layouts which fits automatically for any desktop resolution:
+  * Horizontal (Top) 
+  * Vertical (Right)
+  * G2like (Top & Bottom)
+* Different themes/decors (Default, Ambience, Tribal and Air) which adapt automatically for any resolution. Can changed  on the fly without restart.
+* 4 virtual desktop pages
+* Taskbar to show running apps per page
+* Create thumbs with mini icon and name for iconified applications instead of their icons
+* Lock desk & screensaver
+* Dynamic menus
+  * Wallpaper thumb browser
+  * Personal menu (Favorites)
+* Different config tools
+  * For base settings (Font, layouts, etc)
+  * Governor-tool to handle cpufreq
+  * useful set of GUI tools to configure the global system (Gtk+, Qt, mouse, keyboard, etc)
+* Animation control of window moves
+* Configurable Splash screen
+* Simple "Run" command with FvwmForm
+* Autostart possibility (starting apps while startup)
+* Help messages for mouse bindings in titlebar, window, corners, sides  and icon with Shift-Alt-Ctrl + click. Also for key bindings with Shift-Alt-Ctrl + key
+* Switching focus between windows with Alt-Tab
