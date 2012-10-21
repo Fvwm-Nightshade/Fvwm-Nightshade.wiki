@@ -81,7 +81,6 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
                         </ul></td>
                 </tr>
         </table>
-
     * Building the Tree
 
         ```
