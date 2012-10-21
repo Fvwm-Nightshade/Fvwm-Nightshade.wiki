@@ -130,7 +130,7 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
 <table frame="void" border="0">
     <tr>
         <td><img src="images/icons/important.png" align="middle" alt="Important" </td>
-        <td>Don't use file-roller because the tool cannot handle unix rights in zip files. Use **unzip** instead.</td>
+        <td>Don't use file-roller because the tool cannot handle unix rights in zip files. Use <strong>unzip</strong> instead.</td>
     </tr>
 </table>
 
