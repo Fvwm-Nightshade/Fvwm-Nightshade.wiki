@@ -127,10 +127,10 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
 1. download package from <https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop>
 2. unpack it and switch into the expanded directory
 
-<table frame="void">
+<table frame="void" border="0">
     <tr>
         <td><img src="images/icons/important.png" align="middle" alt="Important" </td>
-        <td>don't use file-roller because the tool cannot handle unix rights in zip files. Use **unzip** instead.</td>
+        <td>Don't use file-roller because the tool cannot handle unix rights in zip files. Use **unzip** instead.</td>
     </tr>
 </table>
 
