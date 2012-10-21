@@ -71,21 +71,17 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
     * for rpm:
         * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php>
         
-        <table>
-            <tr>
-                <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
-                <td><strong>rpm-dist</strong> doesn't work at the moment. You must fix the following:
-                    <ul>
-                         <li>rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in</li>
-                         <li>add in configure.ac after line 1766: bin/fvwm-menu-desktop-config.fpl</li>
-                    </ul></td>
-            </tr>
+            <table>
+                <tr>
+                    <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
+                    <td><strong>rpm-dist</strong> doesn't work at the moment. You must fix the following:
+                        <ul>
+                             <li>rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in</li>
+                             <li>add in configure.ac after line 1766: bin/fvwm-menu-desktop-config.fpl</li>
+                        </ul></td>
+                </tr>
         </table>
-          ```
-          unfortunatelly rpm-dist doesn't work at the moment. You've to fix the following:
-                - rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in
-                - add in configure.ac after line 1766: bin/fvwm-menu-desktop-config.fpl
-          ```
+
     * Building the Tree
 
         ```
