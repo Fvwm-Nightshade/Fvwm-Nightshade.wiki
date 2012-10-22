@@ -72,8 +72,6 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
         * Do the Initial Setup
         * Checking Out Source Code:
 
-          $ cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
-
           ```
           $ cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
           ```
@@ -153,19 +151,19 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
 3. Fvwm-Nightshade will be installed to /usr/local by default. So root permissions are required. Run
 
     ```
-     # make install
+    $ [sudo] make install
     ```
 
   If you want to install Fvwm-Nightshade to another directory you can change the prefix:
 
     ```
-     # make prefix=<other_dir> install
+    $ [sudo] make prefix=<other_dir> install
     ```
 
     If Fvwm is installed in another directory then /usr/share/fvwm you have to told make where because there are some scripts which have to be installed into Fvwm.
 
     ```
-     # make fvwm_path=<path_to_fvwm> install
+    $ [sudo] make fvwm_path=<path_to_fvwm> install
     ```
 
 Now Fvwm-Nightshade is installed and you can login, change the base settings and enjoy.
