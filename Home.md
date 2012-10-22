@@ -1,6 +1,6 @@
 <table width="100%">
     <tr>
-        <td><a href="wiki/Home" title="Home">Home</a></td>
+        <td><a href="wiki/Home" title="Home"><strong>Home</strong></a></td>
         <td><a href="wiki/News" title="News">News</a></td>
         <td><a href="wiki/Screenshots" title="Screenshots">Screenshots</a></td>
         <td><a href="wiki/Downloads" title="Downloads">Downloads</a></td>
