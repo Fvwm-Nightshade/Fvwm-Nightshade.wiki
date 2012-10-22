@@ -10,7 +10,7 @@
 +++
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
-</ul>
+</ul><hr>
 +++
 
 fns-find-icon(1)
