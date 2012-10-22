@@ -1,17 +1,31 @@
-[width="100%",options="header"]
-|====
-| link:Home[Home] | link:News[News] | link:Screenshots[Screenshots] | link:Downloads[Downloads] | link:Documentation[Documentation] | link:Community[Community] | link:Get-Involved[Get Involved] 
-|====
-
-* link:Documentation[Common]
-* link:Installation[Installation]
-* Tools
-
 +++
+<table width="100%">
+    <tr>
+        <td><a href="Home" title="Home"><strong>Home</strong>
+</a></td>
+        <td><a href="News" title="News"><strong>News</strong>
+</a></td>
+        <td><a href="Screenshots" title="Screenshots"><strong>Screenshots</strong>
+</a></td>
+        <td><a href="Downloads" title="Downloads"><strong>Downloads</strong>
+</a></td>
+        <td><a href="Documentation" title="Documentation"><strong>Documentation</strong>
+</a></td>
+        <td><a href="Community" title="Community"><strong>Community</strong>
+</a></td>
+        <td><a href="Get-Involved" title="Get Involved"><strong>Get Involved</strong>
+</a></td>
+    </tr>
+</table>
+
+* Common
+* [Installation](Installation "How to install Fvwm-Nightshade")
+* [Tools](Tools "Used Tools in Fvwm-Nightshade")
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
 </ul><hr>
 +++
+
 
 fns-find-icon(1)
 ================
