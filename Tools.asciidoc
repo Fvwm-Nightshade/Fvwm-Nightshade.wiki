@@ -3,13 +3,14 @@
 | link:Home[Home] | link:News[News] | link:Screenshots[Screenshots] | link:Downloads[Downloads] | link:Documentation[Documentation] | link:Community[Community] | link:Get-Involved[Get Involved] 
 |====
 
-* link:Documentation["Common", alt="Common usage of Fvwm-Nightshade"]
-* [Common](Documentation "Common usage of Fvwm-Nightshade")
-* [Installation](Installation "How to install Fvwm-Nightshade")
+* link:Documentation[Common]
+* link:Installation[Installation]
 * Tools
+<p>
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
 </ul>]
+</p>
 
 fns-find-icon(1)
 ================
