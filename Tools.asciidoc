@@ -1,4 +1,3 @@
-+++ 
 <table width="100%">
     <tr>
         <td><a href="Home" title="Home">Home</a></td>
@@ -17,7 +16,6 @@
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
 </ul>
-+++ 
 
 fns-find-icon(1)
 ================
