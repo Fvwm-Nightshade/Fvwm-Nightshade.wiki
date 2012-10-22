@@ -8,11 +8,9 @@
 * Tools
 
 +++
-<p>
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
-</ul>]
-</p>
+</ul>
 +++
 
 fns-find-icon(1)
