@@ -1,4 +1,7 @@
-pass:[<table width="100%">
+|====
+| link:Home[*Home*] | link:News[*News*] | link:Screenshots[*Screenshots*] | link:Downloads[*Downloads*] | link:Documentation[*Documentation*] | link:Community[*Community*] | link:Get-Involved[*Get Involved*] 
+|====
+<table width="100%">
     <tr>
         <td><a href="Home" title="Home">Home</a></td>
         <td><a href="News" title="News">News</a></td>
