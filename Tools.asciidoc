@@ -29,6 +29,7 @@
 <hr>
 +++
 
+[[FnsFindIcon]]
 fns-find-icon(1)
 ================
 :doctype: manpage
