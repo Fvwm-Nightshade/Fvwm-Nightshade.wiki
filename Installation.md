@@ -25,6 +25,7 @@
     <li><a href="#InstallOthers">Step 2: Installing Others</a></li>
     <li><a href="#InstallFNS">Step 3: Installing Fvwm-Nightshade</a></li>
 </ul>
+* [Tools](Tools "Used Tools for Fvwm-Nightshade")
 
 ***
 Fvwm-Nightshade is based on Fvwm but for full functionality you have to install more than Fvwm. Below all dependencies are listed
