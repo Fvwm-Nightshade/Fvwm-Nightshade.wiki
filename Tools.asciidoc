@@ -17,6 +17,17 @@
 </a></td>
     </tr>
 </table>
+
+<ul>
+    <li><a href="Common" Title="Common usage of Fvwm-Nightshade">Common</a></li>
+    <li><a href="Installation" Title="How to install Fvwm-Nightshade">Installation</a></li>
+    <li><a href="Tools" Title="Used Tools in Fvwm-Nightshade">Tools</a>
+        <ul>
+            <li><a href="#FnsFindIcon">fns-find-icon</a></li>
+        </ul>
+    </li>
+</ul>
+<hr>
 +++
 
 * Common
