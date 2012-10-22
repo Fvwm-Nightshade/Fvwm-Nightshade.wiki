@@ -1,4 +1,4 @@
-<table width="100%">
+pass:[<table width="100%">
     <tr>
         <td><a href="Home" title="Home">Home</a></td>
         <td><a href="News" title="News">News</a></td>
@@ -15,7 +15,7 @@
 * Tools
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
-</ul>
+</ul>]
 
 fns-find-icon(1)
 ================
