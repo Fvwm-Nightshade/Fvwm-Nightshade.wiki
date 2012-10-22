@@ -159,7 +159,9 @@ AUTHOR
 (C) 2012 Thomas Funk <t.funk@web.de>
 
 +++
+<p> </p>
 <hr>
+<p> </p>
 +++
 
 [[FnsStartApp]]
