@@ -1,4 +1,4 @@
-[width="100%",options="headers"]
+[width="100%",options="header"]
 |====
 | link:Home[Home] | link:News[News] | link:Screenshots[Screenshots] | link:Downloads[Downloads] | link:Documentation[Documentation] | link:Community[Community] | link:Get-Involved[Get Involved] 
 |====
