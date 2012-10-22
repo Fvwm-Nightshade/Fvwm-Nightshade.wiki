@@ -155,6 +155,15 @@ Shows program's version number and exit.
 Shows short help and exit.
 
 
+AUTHOR
+------
+
+(C) 2012 Thomas Funk <t.funk@web.de>
+
++++
+<hr>
++++
+
 [[FnsStartApp]]
 fns-start-programs(1)
 =====================
@@ -225,6 +234,15 @@ Show a short help and exiting.
 Show the version and exiting.
 
 
+AUTHOR
+------
+
+(C) 2012 Thomas Funk <t.funk@web.de>
+
++++
+<hr>
++++
+
 [[FnsBuiltTraylist]]
 fns-built-trayapplist(1)
 ========================
@@ -280,3 +298,8 @@ Show a short help and exiting.
 +
 Show the version and exiting.
 
+
+AUTHOR
+------
+
+(C) 2012 Thomas Funk <t.funk@web.de>
