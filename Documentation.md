@@ -12,6 +12,7 @@
 
 * Common
 * [Installation](Installation "How to install Fvwm-Nightshade")
+* [Tools](Tools "Used Tools in Fvwm-Nightshade")
 
 ****
 ## Common
