@@ -1,4 +1,3 @@
-
 +++
 <table width="100%">
     <tr>
@@ -18,10 +17,12 @@
 </a></td>
     </tr>
 </table>
++++
 
 * Common
 * [Installation](Installation "How to install Fvwm-Nightshade")
 * [Tools](Tools "Used Tools in Fvwm-Nightshade")
++++
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
 </ul><hr>
