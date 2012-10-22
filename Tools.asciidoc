@@ -7,11 +7,13 @@
 * link:Installation[Installation]
 * Tools
 
++++
 <p>
 <ul>
     <li><a href="#FnsFindIcon">fns-find-icon</a></li>
 </ul>]
 </p>
++++
 
 fns-find-icon(1)
 ================
