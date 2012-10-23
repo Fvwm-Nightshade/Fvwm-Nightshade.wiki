@@ -22,8 +22,29 @@
 First of all what is it not - it is not a new desktop and it is not a standalone application. So what is it then?
 It is a lightweight but feature rich and good looking configuration of [Fvwm](http://www.fvwm.org "Fvwm"). It contains many useful things to make work and life easier with a flavor of a modern desktop.
 
-## Features
+## Why we developing Fvwm-Nightshade
+Fvwm is a fast, stable and highly configurable windowmanager, despite of his age it can keep up with younger desktop environments easily.
 
+Unfortunately Fvwm has three problems, beginners become frightened to test it:
+1. Most distributions containing a too old version of Fvwm in their repositories (e.g. 2.5.27). Since release 2.6 older versions of Fvwm are not longer supported and therefore interested persons have to compile Fvwm from source.
+2. If this was successfully done and Fvwm is started, not much will be shown. Searching the web for better configuration than the default discovers many results. There are many good looking and feature rich configurations ([1][1],[2][2]) but trying them to run ends up mostly in frustration to get them working (except [3][3] and [4][4]). Some people then try to test once or twice (if any) and than Fvwm is removed forever and replaced with Xfce, Lxde or Openbox because ...
+3. Mostly of the configurations are too complicated/confusable. Or they're made for one desktop resolution only. Or they're too old and made for static systems. To adapt them means to become acquainted with Fvwm's huge documentation, but RTFM isn't that what normal users like. They want to install a desktop environment and then work with it, not experimenting many days to get it work.
+
+This is why we developed Fvwm-Nightshade. We want to show
+- how easy it is to install
+- how good and modern looking Fvwm can be
+- how fine it is for daily work
+- that it can work out of the box
+- some specials other desktop haven't
+
+Ok, Fvwm-Nightshade isn't fully complete but with the users help it will be in the future. Give it a try and send us your impressions.
+
+[1]:http://www.fvwmforums.org/phpBB3/viewforum.php?f=39&sid=756bd760e51a044f86fe29e295592d5a "FvwmForum - Screenshot & Configs"
+[2]:http://box-look.org/index.php?xcontentmode=7314&PHPSESSID=42743de7ba1f15717817f5f2b3342296 "Box-Look.org - Fvwm Themes"
+[3]:http://fvwm-themes.sourceforge.net/ "FVWM Themes"
+[4]:http://home.gna.org/fvwm-crystal/ "FVWM-Crystal"
+
+## Features
 * Different layouts which fits automatically for any desktop resolution:
   * Horizontal (Top) 
   * Vertical (Right)
