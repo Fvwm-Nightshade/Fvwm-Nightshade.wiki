@@ -71,3 +71,4 @@ Here are the current features we've implemented:
 * Autostart possibility (starting apps while startup)
 * Help messages for mouse bindings in titlebar, window, corners, sides  and icon with Shift-Alt-Ctrl + click. Also for key bindings with Shift-Alt-Ctrl + key
 * Switching focus between windows with Alt-Tab
+* Key bindings leaned on to the "bigger" DE's
