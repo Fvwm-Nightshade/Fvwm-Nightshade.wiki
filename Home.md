@@ -26,8 +26,11 @@ It is a lightweight but feature rich and good looking configuration of [Fvwm](ht
 Fvwm is a fast, stable and highly configurable windowmanager, despite of his age it can keep up with younger desktop environments easily.
 
 Unfortunately Fvwm has three problems, beginners become frightened to test it:
+
 1. Most distributions containing a too old version of Fvwm in their repositories (e.g. 2.5.27). Since release 2.6 older versions of Fvwm are not longer supported and therefore interested persons have to compile Fvwm from source.
+
 2. If this was successfully done and Fvwm is started, not much will be shown. Searching the web for better configuration than the default discovers many results. There are many good looking and feature rich configurations ([1][1],[2][2]) but trying them to run ends up mostly in frustration to get them working (except [3][3] and [4][4]). Some people then try to test once or twice (if any) and than Fvwm is removed forever and replaced with Xfce, Lxde or Openbox because ...
+
 3. Mostly of the configurations are too complicated/confusable. Or they're made for one desktop resolution only. Or they're too old and made for static systems. To adapt them means to become acquainted with Fvwm's huge documentation, but RTFM isn't that what normal users like. They want to install a desktop environment and then work with it, not experimenting many days to get it work.
 
 This is why we developed Fvwm-Nightshade. We want to show
