@@ -29,7 +29,7 @@ Unfortunately Fvwm has three problems, beginners become frightened to test it:
 
 1. Most distributions containing a too old version of Fvwm in their repositories (e.g. 2.5.27). Since release 2.6 older versions of Fvwm are no longer supported and therefore interested persons have to compile Fvwm from source.
 
-2. If this was successfully done and Fvwm is started, not much will be shown. Searching the web for better configurations than the default discovers many results. There are good looking and feature rich configurations (e.g. [1][1], [2][2]) but trying them to run ends up mostly in frustration to get them working (except [3][3] and [4][4]). People try to test some of them with more or less good results but at the end Fvwm is removed and replaced with Xfce, Lxde or Openbox because ...
+2. If this was successfully done and Fvwm is started, not much will be shown. Searching the web for better configurations than the default one discovers many results. There are good looking and feature rich configurations (e.g. [1][1], [2][2]) but trying them to run ends up mostly in frustration to get them working (except [3][3] and [4][4]). People try to test some of them with more or less good results but at the end Fvwm is removed and replaced with Xfce, Lxde or Openbox because ...
 
 3. Mostly of the configurations are too complicated/confusable. Or they're made for one desktop resolution only. Some are too old or made for static systems. To adapt them means to become acquainted with Fvwm's huge documentation, but RTFM isn't that what normal users like. They want to install a desktop environment and then work with it, not experimenting many days to get it work.
 
