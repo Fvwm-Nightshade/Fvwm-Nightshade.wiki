@@ -19,7 +19,7 @@
 </table>
 
 * Common
-* [Installation](Installation "How to install Fvwm-Nightshade")
+* [Installation/Deinstallation](Installation "How to install/deinstall Fvwm-Nightshade")
 * [Tools](Tools "Used Tools in Fvwm-Nightshade")
 
 ****
