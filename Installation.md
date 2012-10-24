@@ -131,11 +131,11 @@ It is now time to install the rest of the required packages
          in a seperate package)
 * **conky**
 * **xscreensaver**
-* **eterm** (not in all distributions available. See Tips)
+* **eterm** (not in all distributions available. See [Tips][Tips])
 * **imagemagick**
-* **stalonetray** (not in all distributions available. See Tips)
+* **stalonetray** (not in all distributions available. See [Tips][Tips])
 
-If you want some packages from recommended and useful install them also.
+If you want some packages from _recommended_ and _useful_ install them also.
 
 <h2><a name="InstallFNS">Step 3: Installing Fvwm-Nightshade</a></h2>
 We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
@@ -203,7 +203,9 @@ https://apps.fedoraproject.org/packages/
 
 ####Some package search sites
 http://pkgs.org
+
 http://rpm.pbone.net/
+
 http://www.rpmseek.com/index.html
 
     
