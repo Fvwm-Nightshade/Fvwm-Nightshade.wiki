@@ -132,9 +132,8 @@ It is now time to install the rest of the required packages
 * **conky**
 * **xscreensaver**
 <li><strong>eterm</strong> (not in all distributions available. See <a href="#Tips">Tips</a></li>
-* **eterm** (not in all distributions available. See [Tips][Tips])
 * **imagemagick**
-* **stalonetray** (not in all distributions available. See [Tips][Tips])
+<li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a></li>
 
 If you want some packages from _recommended_ and _useful_ install them also.
 
