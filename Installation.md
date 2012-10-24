@@ -131,6 +131,9 @@ It is now time to install the rest of the required packages
          in a seperate package)
 * **conky**
 * **xscreensaver**
+<ul>
+    <li><strong>eterm</strong> (not in all distributions available. See <a href="#Tips">Tips</a></li>
+</ul>
 * **eterm** (not in all distributions available. See [Tips][Tips])
 * **imagemagick**
 * **stalonetray** (not in all distributions available. See [Tips][Tips])
