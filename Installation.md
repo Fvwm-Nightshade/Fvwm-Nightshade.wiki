@@ -19,12 +19,14 @@
 </table>
 
 * [Common](Documentation "Common usage of Fvwm-Nightshade")
-* Installation
+* Installation/Deinstallation
 <ul>
     <li><a href="#Dependencies">Dependencies</a></li>
     <li><a href="#InstallFvwm">Step 1: Installing Fvwm</a></li>
     <li><a href="#InstallOthers">Step 2: Installing Others</a></li>
     <li><a href="#InstallFNS">Step 3: Installing Fvwm-Nightshade</a></li>
+    <li><a href="#UnInstallFNS">Uninstalling Fvwm-Nightshade</a></li>
+    <li><a href="#Tips">Tips</a></li>
 </ul>
 * [Tools](Tools "Used Tools for Fvwm-Nightshade")
 
@@ -168,7 +170,41 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
 
 Now Fvwm-Nightshade is installed and you can login, change the base settings and enjoy.
 
-    
-    
+<h2><a name="UnInstallFNS">Uninstalling Fvwm-Nightshade</a></h2>
+To remove Fvwm-Nightshade expect ~/.fvwm-nightshade run as root
+
+```
+$ [sudo] make uninstall
+```
+
+If you have installed Fvwm-Nightshade to another directory you have to change the prefix:
+
+```
+$ [sudo] make prefix=<other_dir> install
+```
+
+Also, if Fvwm is installed in another directory then /usr/share/fvwm you have
+to told make where Fvwm is located
+
+```
+$ [sudo] make fvwm_path=<path_to_fvwm> uninstall
+```
+
+<h2><a name="Tips">Tips</a></h2>
+###How to get the required packages
+
+Some distributions haven't all packages in their main repositories. But you can get them over some other ways.
+
+####OpenSuse
+http://software.opensuse.org/search
+
+####Fedora
+https://apps.fedoraproject.org/packages/
+
+####Some package search sites
+http://pkgs.org
+http://rpm.pbone.net/
+http://www.rpmseek.com/index.html
+
     
     
