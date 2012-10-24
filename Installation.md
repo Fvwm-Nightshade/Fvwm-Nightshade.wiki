@@ -131,11 +131,11 @@ It is now time to install the rest of the required packages
          in a seperate package)
 * **conky**
 * **xscreensaver**
-<li><strong>eterm</strong> (not in all distributions available. See <a href="#Tips">Tips</a></li>
+<li><strong>eterm</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 * **imagemagick**
-<li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a></li>
+<li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 
-If you want some packages from _recommended_ and _useful_ install them also.
+If you want some packages from **recommended** and **useful** install them also. If you have problems to get some packages see also <a href="#Tips">Tips</a>
 
 <h2><a name="InstallFNS">Step 3: Installing Fvwm-Nightshade</a></h2>
 We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
