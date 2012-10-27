@@ -1,7 +1,7 @@
 <p> </p>
 <table width="100%">
     <tr>
-        <td><img src="wiki/images/icons/home.png" align="left" alt="Home"><a href="wiki/Home" title="Home"><strong>Home</strong>
+        <td><img src="wiki/images/icons/home.png" style="vertical-align:middle" alt="Home"><a href="wiki/Home" title="Home"><strong>Home</strong>
 </a></td>
         <td><a href="wiki/News" title="News"><strong>News</strong>
 </a></td>
