@@ -1,8 +1,8 @@
 <p> </p>
 <table width="100%">
     <tr>
-        <td><img src="wiki/images/icons/home.png" alt="Home"><a href="wiki/Home" title="Home"><strong>Home</strong>
-</a></td>
+        <td><a href="wiki/Home" title="Home"><strong>Home</strong>
+</a><img src="wiki/images/icons/home.png" align="middle" alt="Home"></td>
         <td><a href="wiki/News" title="News"><strong>News</strong>
 </a></td>
         <td><a href="wiki/Screenshots" title="Screenshots"><strong>Screenshots</strong>
