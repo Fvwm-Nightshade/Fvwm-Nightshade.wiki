@@ -3,17 +3,17 @@
     <tr>
         <td><img src="wiki/images/icons/home.png" align="absmiddle" alt="Home"><a href="wiki/Home" title="Home"><strong>Home</strong>
 </a></td>
-        <td><a href="wiki/News" title="News"><strong>News</strong>
+        <td><img src="wiki/images/icons/news.png" align="absmiddle" alt="News"><a href="wiki/News" title="News"><strong>News</strong>
 </a></td>
-        <td><a href="wiki/Screenshots" title="Screenshots"><strong>Screenshots</strong>
+        <td><img src="wiki/images/icons/screenshots.png" align="absmiddle" alt="Screenshots"><a href="wiki/Screenshots" title="Screenshots"><strong>Screenshots</strong>
 </a></td>
-        <td><a href="wiki/Downloads" title="Downloads"><strong>Downloads</strong>
+        <td><img src="wiki/images/icons/downloads.png" align="absmiddle" alt="Downloads"><a href="wiki/Downloads" title="Downloads"><strong>Downloads</strong>
 </a></td>
-        <td><a href="wiki/Documentation" title="Documentation"><strong>Documentation</strong>
+        <td><img src="wiki/images/icons/documentation.png" align="absmiddle" alt="Documentation"><a href="wiki/Documentation" title="Documentation"><strong>Documentation</strong>
 </a></td>
-        <td><a href="wiki/Community" title="Community"><strong>Community</strong>
+        <td><img src="wiki/images/icons/community.png" align="absmiddle" alt="Community"><a href="wiki/Community" title="Community"><strong>Community</strong>
 </a></td>
-        <td><a href="wiki/Get-Involved" title="Get Involved"><strong>Get Involved</strong>
+        <td><img src="wiki/images/icons/get-involved.png" align="absmiddle" alt="Get-Involved"><a href="wiki/Get-Involved" title="Get Involved"><strong>Get Involved</strong>
 </a></td>
     </tr>
 </table>
