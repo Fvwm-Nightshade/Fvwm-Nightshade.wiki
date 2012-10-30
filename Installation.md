@@ -50,7 +50,7 @@ We have divided them into 3 groups:
 
 ### Recommended - *important but indispensable to life*
 *  **gnomes network manager** (to have a network controlling tool resides in the systray)
-*  **wm-icons** (shows special window manager icons in the menu)
+*  [**wm-icons**](http://wm-icons.sourceforge.net/) (shows special window manager icons in the menu)
 *  **Volume Icon** (volume control in the systray)
 
 ### Useful - *nice to have*
