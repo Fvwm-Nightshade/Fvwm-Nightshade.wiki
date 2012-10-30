@@ -198,15 +198,20 @@ Some distributions haven't all packages in their main repositories. But you can 
 ####OpenSuse
 http://software.opensuse.org/search
 
+To install a downloaded package use yast (as root) to solve package dependencies with
+
+```
+# yast -i <path_to_rpm_package>
+```
+
 ####Fedora
 https://apps.fedoraproject.org/packages/
 
 To install a downloaded package use yum (as root) to solve package dependencies with
 
 ```
-# yum --nogpgcheck localinstall <rpm-package>
+# yum --nogpgcheck localinstall <path_to_rpm_package>
 ```
-
 
 ####Some package search sites
 http://pkgs.org
