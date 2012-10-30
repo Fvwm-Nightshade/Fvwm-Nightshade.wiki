@@ -201,12 +201,20 @@ http://software.opensuse.org/search
 ####Fedora
 https://apps.fedoraproject.org/packages/
 
+To install a downloaded package use yum (as root) to solve package dependencies with
+
+```
+# yum --nogpgcheck localinstall <rpm-package>
+```
+
+
 ####Some package search sites
 http://pkgs.org
 
 http://rpm.pbone.net/
 
 http://www.rpmseek.com/index.html
+
 
     
     
