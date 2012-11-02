@@ -71,9 +71,9 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
         * unpack it
         * install tools listed in ["Before you Begin"](http://www.fvwm.org/documentation/dev_cvs.php#before)
     * from Fvwm CVS (recommended)
-        * Open <http://www.fvwm.org/documentation/dev_cvs.php>
-        * Do the Initial Setup
-        * Checking Out Source Code:
+        * install tools listed in ["Before you Begin"](http://www.fvwm.org/documentation/dev_cvs.php#before)
+        * do the [Initial Setup](http://www.fvwm.org/documentation/dev_cvs.php#initial)
+        * [Checking Out Source Code:](http://www.fvwm.org/documentation/dev_cvs.php#checkout)
 
           ```
           $ cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
