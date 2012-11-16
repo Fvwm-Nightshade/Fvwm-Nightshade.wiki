@@ -47,7 +47,7 @@ We have divided them into 3 groups:
 *  **librsvg2** (fvwm-menu-desktop need this library to convert svg icons)
 *  [**stalonetray**](http://stalonetray.sourceforge.net/) (needed for the Systemtray)
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
-*  **xwd** (helper app to create screenshots)
+*  **x11-apps** (A collection of common X Window System applications)
 
 ### Recommended - *important but indispensable to life*
 *  **networkmanager-gnome** (to have a network controlling tool resides in the systray)
@@ -166,7 +166,7 @@ It is now time to install the rest of the required packages
 *  **librsvg2** (fvwm-menu-desktop need this library to convert svg icons)
 <li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
-*  **xwd** (helper app to create screenshots)
+*  **x11-apps** (A collection of common X Window System applications)
 
 If you want some packages from **recommended** and **useful** install them also. If you have problems to get some packages see also <a href="#Tips">Tips</a>
 
