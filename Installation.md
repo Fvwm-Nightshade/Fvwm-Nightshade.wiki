@@ -70,7 +70,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
 1. Get latest Fvwm
     * from distribution if available (mostly not)
     * from Fvwm homepage
-        * open <ftp://ftp.fvwm.org/pub/fvwm/devel/snapshots/> and download latest snapshot
+        * open <ftp://ftp.fvwm.org/pub/fvwm/devel/snapshots/> and download latest snapshot (use cvs because fvwm-menu-desktop-config.fpl missing - status: 11.2012)
         * unpack it
         * install tools listed in ["Before you Begin"](http://www.fvwm.org/documentation/dev_cvs.php#before)
     * from Fvwm CVS (recommended)
