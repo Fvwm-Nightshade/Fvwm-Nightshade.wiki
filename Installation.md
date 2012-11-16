@@ -140,7 +140,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
 5. Install Fvwm
    To install Fvwm you need root rights!
     * rpm:
-      The package is located under /home/<your_user_name>/redhat/RPMS/i386/
+      The package is located under /home/[your_user_name]/redhat/RPMS/i386/
       ```
       # rpm -ivh /home/<your_user_name>/redhat/RPMS/i386/fvwm-2.6.x-0.<date>.i386.rpm
       ```
