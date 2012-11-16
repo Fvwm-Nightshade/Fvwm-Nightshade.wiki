@@ -48,6 +48,7 @@ We have divided them into 3 groups:
 *  [**stalonetray**](http://stalonetray.sourceforge.net/) (needed for the Systemtray)
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
 *  **x11-apps** (A collection of common X Window System applications)
+*  **gksu/Beesu** (wrapper around su to let you have a graphic interface)
 
 ### Recommended - *important but indispensable to life*
 *  **networkmanager-gnome** (to have a network controlling tool resides in the systray)
@@ -167,6 +168,7 @@ It is now time to install the rest of the required packages
 <li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
 *  **x11-apps** (A collection of common X Window System applications)
+*  **gksu/Beesu** (wrapper around su to let you have a graphic interface)
 
 If you want some packages from **recommended** and **useful** install them also. If you have problems to get some packages see also <a href="#Tips">Tips</a>
 
