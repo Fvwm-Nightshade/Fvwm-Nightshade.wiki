@@ -119,21 +119,23 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
     </table>
  
 4. Compile Fvwm
-    * run
+    * deb
+        * run
 
-      ```
-      $ ./configure --prefix=/usr
-      ```
-    * create deb package:
+          ```
+          $ ./configure --prefix=/usr
+          ```
+        * create deb package:
 
-      ```
-      $ make deb-inplace
-      ```
-    * create rpm package:
+          ```
+          $ make deb-inplace
+          ```
+    * rpm
+        * create rpm package:
 
-      ```
-      $ make rpm-dist
-      ```
+          ```
+          $ make rpm-dist
+          ```
 
 5. Install Fvwm
 
