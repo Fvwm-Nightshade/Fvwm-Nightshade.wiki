@@ -81,7 +81,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
 
 2. Prepare source code
     * for rpm:
-        * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php>
+        * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php> "Before you Begin"
         
             <table>
                 <tr>
