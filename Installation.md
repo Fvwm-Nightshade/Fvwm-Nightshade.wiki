@@ -83,7 +83,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
     * for rpm:
         * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php> "Before you Begin" and install listed packages (don't forget 'rpm-build' ^^).
         * next step "Where rpms will be created" and create ~/.rpmmacros file.
-        * read "Creating binary and source rpm packages" 
+        * read "Creating binary and source rpm packages" but wait ... 
         
             <table>
                 <tr>
