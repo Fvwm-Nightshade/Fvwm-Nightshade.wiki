@@ -162,7 +162,9 @@ It is now time to install the rest of the required packages
 * **xscreensaver**
 <li><strong>eterm</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 * **ImageMagick**
+*  **librsvg2-bin** (fvwm-menu-desktop need this library to convert svg icons. Look for 'librsvg2')
 <li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
+*  **cpufreq** (nedded for the Governor tool to control cpu states)
 
 If you want some packages from **recommended** and **useful** install them also. If you have problems to get some packages see also <a href="#Tips">Tips</a>
 
