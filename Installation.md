@@ -101,7 +101,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
                         </ul></td>
                 </tr>
         </table>
-    * deb:
+    * for deb:
         * mostly the libs in braces in the "no" lines at the end of the configure call
         * also package libXt-dev if X11/Intrinsic.h not found while make
 
