@@ -142,16 +142,16 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
    To install Fvwm you need root rights!
     * rpm:
 
-    The package is located under /home/[your_user_name]/redhat/RPMS/i386/
-      ```
-      # rpm -ivh /home/<your_user_name>/redhat/RPMS/i386/fvwm-2.6.x-0.<date>.i386.rpm
-      ```
+        The package is located under /home/[your_user_name]/redhat/RPMS/i386/
+          ```
+          # rpm -ivh /home/<your_user_name>/redhat/RPMS/i386/fvwm-2.6.x-0.<date>.i386.rpm
+          ```
     * deb:
 
-    The package is created one level higher than the fvwm/fvwm-snapshot folder
-      ```
-      # dpkg -i ../<path_to_fvwm/fvwm-snapshot>/fvwm-2.6.x-0.<date>.i386.deb
-      ```
+        The package is created one level higher than the fvwm/fvwm-snapshot folder
+          ```
+          # dpkg -i ../<path_to_fvwm/fvwm-snapshot>/fvwm-2.6.x-0.<date>.i386.deb
+          ```
 
 <h2><a name="InstallOthers">Step 2: Installing Others</a></h2>
 It is now time to install the rest of the required packages
