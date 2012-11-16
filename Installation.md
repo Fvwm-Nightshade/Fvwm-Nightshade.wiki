@@ -155,13 +155,13 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
 
 <h2><a name="InstallOthers">Step 2: Installing Others</a></h2>
 It is now time to install the rest of the required packages
-* **python-xdg** (normally installed on most systems)
+* **python-xdg** (normally installed on most systems. Look for 'pyxdg')
 * **xterm** (normally installed with xserver but some distributions swapped it out
          in a seperate package)
 * **conky**
 * **xscreensaver**
 <li><strong>eterm</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
-* **imagemagick**
+* **ImageMagick**
 <li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 
 If you want some packages from **recommended** and **useful** install them also. If you have problems to get some packages see also <a href="#Tips">Tips</a>
