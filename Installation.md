@@ -43,15 +43,15 @@ We have divided them into 3 groups:
 *  [**conky**](http://conky.sourceforge.net/) (for clock/date, cpu graph)
 *  **xscreensaver** (for locking desk, screensaver)
 *  **eterm** (contains Esetroot for displaying wallpaper)
-*  **imagemagick** (needed for thumbnailing, menu icons, …)
-*  **librsvg2-bin** (fvwm-menu-desktop need this library to convert svg icons)
+*  **ImageMagick** (needed for thumbnailing, menu icons, …)
+*  **librsvg2** (fvwm-menu-desktop need this library to convert svg icons)
 *  [**stalonetray**](http://stalonetray.sourceforge.net/) (needed for the Systemtray)
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
 
 ### Recommended - *important but indispensable to life*
 *  **gnomes network manager** (to have a network controlling tool resides in the systray)
 *  [**wm-icons**](http://wm-icons.sourceforge.net/) (shows special window manager icons in the menu)
-*  [**Volume Icon**](http://softwarebakery.com/maato/volumeicon.html) (volume control in the systray)
+*  [**volumeicon**](http://softwarebakery.com/maato/volumeicon.html) (volume control in the systray)
 
 ### Useful - *nice to have*
 *  [**fdpowermon**](https://aur.archlinux.org/packages.php?ID=57955) (important for notebooks - simple perl script to show the battery state)
@@ -162,7 +162,7 @@ It is now time to install the rest of the required packages
 * **xscreensaver**
 <li><strong>eterm</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 * **ImageMagick**
-*  **librsvg2-bin** (fvwm-menu-desktop need this library to convert svg icons. Look for 'librsvg2')
+*  **librsvg2** (fvwm-menu-desktop need this library to convert svg icons)
 <li><strong>stalonetray</strong> (not in all distributions available. See <a href="#Tips">Tips</a>)</li>
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
 
