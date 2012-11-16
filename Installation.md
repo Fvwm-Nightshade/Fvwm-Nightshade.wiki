@@ -96,7 +96,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
                     <td><strong>rpm-dist</strong> doesn't work at the moment. You must fix the following:
                         <ul>
                              <li>switch into the extracted fvwm or fvwm-snapshot folder</li>
-                             <li>add in configure.ac after line 1766: bin/fvwm-menu-desktop-config.fpl</li>
+                             <li>add in configure.ac after line 1766: <TAB>bin/fvwm-menu-desktop-config.fpl</li>
                              <li>rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in</li>
                         </ul></td>
                 </tr>
