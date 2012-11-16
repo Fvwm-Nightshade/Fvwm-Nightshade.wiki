@@ -113,7 +113,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
     <table>
         <tr>
             <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
-            <td>You can ignore "With GNOME libs support in FvwmGtk? no: Can't find working gnome-config" because Fvwm wants Gtk+ <strong>Version 1</strong> which is obsolete long ago.
+            <td>You can ignore "With GNOME libs support in FvwmGtk? no: Can't find working gnome-config" because Fvwm wants Gtk+ <strong>Version 1</strong> which is obsolete since ages and newer distributions don't has it anymore.
             </td>
         </tr>
     </table>
