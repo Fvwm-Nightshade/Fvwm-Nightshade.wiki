@@ -101,18 +101,15 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
                         </ul></td>
                 </tr>
         </table>
-    * Building the Tree
-
-        ```
-        $ utils/configure_dev.sh
-        ```
-
-3. Install all needed dev libs
     * deb:
         * mostly the libs in braces in the "no" lines at the end of the configure call
         * also package libXt-dev if X11/Intrinsic.h not found while make
-    * rpm:
-        * for full list see <http://www.fvwm.org/documentation/dev_creating_rpms.php>
+
+3. Building the Tree
+
+    ```
+    $ utils/configure_dev.sh
+    ```
 
 4. Compile Fvwm
     * run
