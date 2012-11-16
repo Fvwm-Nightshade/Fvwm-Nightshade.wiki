@@ -144,7 +144,6 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
       ```
       # rpm -ivh /home/<your_user_name>/redhat/RPMS/i386/fvwm-2.6.x-0.<date>.i386.rpm
       ```
-
     * deb:
       The package is created one level higher than the fvwm/fvwm-snapshot folder
       ```
