@@ -102,15 +102,22 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
                 </tr>
         </table>
     * for deb:
-        * mostly the libs in braces in the "no" lines at the end of the configure call
-        * also package libXt-dev if X11/Intrinsic.h not found while make
+        * it's mostly easier to do "3. Building the Tree" before installing packages because the absent packages/libs are in braces in the "no" lines at the end of the summary ;)
+        * if X11/Intrinsic.h not found while make you need package libXt-dev, too.
 
 3. Building the Tree
 
     ```
     $ utils/configure_dev.sh
     ```
-
+    <table>
+        <tr>
+            <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
+            <td>You can ignore "With GNOME libs support in FvwmGtk? no: Can't find working gnome-config" because Fvwm wants Gtk+ <strong>Version 1</strong> which is obsolete long ago.
+            </td>
+        </tr>
+    </table>
+ 
 4. Compile Fvwm
     * run
 
