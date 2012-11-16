@@ -79,7 +79,7 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
           $ cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
           ```
 
-2. Prepare source code
+2. Prepare environment
     * for rpm:
         * follow instructions under <http://www.fvwm.org/documentation/dev_creating_rpms.php> "Before you Begin" and install listed packages (don't forget 'rpm-build' ^^).
         * next step "Where rpms will be created" and create ~/.rpmmacros file with 
