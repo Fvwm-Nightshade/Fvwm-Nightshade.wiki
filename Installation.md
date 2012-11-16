@@ -54,6 +54,7 @@ We have divided them into 3 groups:
 *  **networkmanager-gnome** (to have a network controlling tool resides in the systray)
 *  [**wm-icons**](http://wm-icons.sourceforge.net/) (shows special window manager icons in the menu)
 *  [**volumeicon**](http://softwarebakery.com/maato/volumeicon.html) (volume control in the systray)
+*  **pcmanfm** (fast and lightweight filemanager with automount support)
 
 ### Useful - *nice to have*
 *  [**fdpowermon**](https://aur.archlinux.org/packages.php?ID=57955) (important for notebooks - simple perl script to show the battery state)
