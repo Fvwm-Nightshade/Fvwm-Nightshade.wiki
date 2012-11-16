@@ -49,16 +49,16 @@ We have divided them into 3 groups:
 *  **cpufreq** (nedded for the Governor tool to control cpu states)
 
 ### Recommended - *important but indispensable to life*
-*  **gnomes network manager** (to have a network controlling tool resides in the systray)
+*  **networkmanager-gnome** (to have a network controlling tool resides in the systray)
 *  [**wm-icons**](http://wm-icons.sourceforge.net/) (shows special window manager icons in the menu)
 *  [**volumeicon**](http://softwarebakery.com/maato/volumeicon.html) (volume control in the systray)
 
 ### Useful - *nice to have*
 *  [**fdpowermon**](https://aur.archlinux.org/packages.php?ID=57955) (important for notebooks - simple perl script to show the battery state)
-*  **bluetooth-applet** (shows the bluetooth state in the systray)
+*  **gnome-bluetooth** (shows the bluetooth state in the systray)
 *  **pm-utils** (needed for suspend and hibernate)
-*  **LxApearance** (makes it easily possible to change Gtk application styles)
-*  **qtconfig for qt3/4** (Qt style changer)
+*  **LxAppearance** (makes it easily possible to change Gtk application styles)
+*  **qt-config for qt3/4** (Qt style changer)
 *  [**xneurs**](http://en.wikipedia.org/wiki/X_Neural_Switcher) (tool to change all around keyboard like language, layout, etc)
 
 <h2><a name="InstallFvwm">Step 1: Installing Fvwm</a></h2>
