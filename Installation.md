@@ -146,6 +146,49 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
           ```
           $ make rpm-dist
           ```
+    * for Arch:
+        * build the package: 
+
+          1.) Create directory where you want to build the package and change to. 
+          ```
+          $ mkdir -p /home/<your_user_name>/packages/fvwm
+          $ cd /home/<your_user_name>/packages/fvwm
+          ```
+          2.) Generate the following file, named 'PKGBUILD'
+          ```
+          # Maintainer: Your Name <youremail@domain.com>
+          pkgname=fvwm-cvs
+          pkgver=2.6.6
+          pkgrel=1
+          pkgdesc="A powerful ICCCM2 compliant multiple virtual desktop window manager for X11"
+          arch=('i686' 'x86_64')
+          url="http://fvwm.org"
+          license=('GPL')
+          depends=('imlib' 'fribidi' 'perl' 'libstroke' 'libxpm' 'librsvg' 'libxinerama' 'libxcursor' 'libpng')
+          makedepends=('cvs' 'gcc' 'make' 'autoconf' 'automake' 'libxslt')
+          provides=('fvwm-devel')
+          conflicts=('fvwm-devel')
+          replaces=('fvwm-devel')
+          options=('!emptydirs' '!makeflags')
+          cvsroot=":pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm"
+          cvsmod="fvwm"
+          
+          build() {
+            cd $startdir/src
+            msg "Connecting to fvwm.org CVS server....please enter 'guest'"
+            cvs -d $cvsroot login
+            msg "Checking out fvwm"
+            cvs -d $cvsroot co -r branch-2_6 $cvsmod
+            cd $startdir/src/fvwm
+            utils/configure_dev.sh
+              ./configure prefix=/usr
+              make && make install
+          }
+          ```
+          3.) Now you must run makepkg as root and the argument --asroot!
+          ```
+          $ sudo makepkg --asroot
+          ```
 
 5. Install Fvwm
 
@@ -161,6 +204,12 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
         The package is created one level higher than the fvwm/fvwm-snapshot folder
           ```
           # dpkg -i ../<path_to_fvwm/fvwm-snapshot>/fvwm-2.6.x-0.<date>.i386.deb
+          ```
+    * Arch:
+
+        The package is created in the previous generated directory
+          ```
+          # pacman -U /home/<your_user_name>/packages/fvwm/fvwm-cvs-2.6.6-1-architecture.pkg.tar.xz
           ```
 
 <h2><a name="InstallOthers">Step 2: Installing Others</a></h2>
