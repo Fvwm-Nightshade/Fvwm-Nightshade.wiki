@@ -104,8 +104,8 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
                         </ul></td>
                 </tr>
         </table>
-    * for deb:
-        * it's mostly easier to do "3. Building the Tree" before installing packages because the absent packages/libs are in braces in the "no" lines at the end of the summary ;)
+    * for deb/Arch:
+        * it's mostly easier to do "3. Building the Tree" before installing packages because the absent packages/dev-libs are in braces in the "no" lines at the end of the summary ;) (Arch: xsltproc => libxslt; librplay not available but normally not needed)
         * if X11/Intrinsic.h not found while make you need package libXt-dev, too.
 
 3. Building the Tree
