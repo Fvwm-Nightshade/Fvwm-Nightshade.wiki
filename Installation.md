@@ -215,9 +215,9 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
           ```
     * Arch:
 
-        The package is created in the previous generated directory
+        The package is created in the previous generated directory. Run
           ```
-          # pacman -U /home/<your_user_name>/packages/fvwm/fvwm-cvs-2.6.6-1-architecture.pkg.tar.xz
+          # pacman -U fvwm-cvs-2.6.6-1-architecture.pkg.tar.xz
           ```
 
 <h2><a name="InstallOthers">Step 2: Installing Others</a></h2>
@@ -269,6 +269,60 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
     ```
     $ [sudo] make fvwm_path=<path_to_fvwm> install
     ```
+
+### Arch-Linux
+
+
+Build the package: 
+
+1. Create directory where you want to build the package and change to. 
+
+    ```
+    $ mkdir -p /home/<your_user_name>/packages/fns
+    $ cd /home/<your_user_name>/packages/fns
+    ```
+
+2. Generate the following file, named 'PKGBUILD'
+
+    ```
+    # Pkgbuild script for Fvwm-Nightshade
+
+    # Maintainer: Bernhard Popp <fvwmnightshade@gmail.com>
+
+    pkgname=Fvwm-Nightshade
+    pkgver=0.5.31
+    pkgrel=1
+    pkgdesc="user fiendly and flexible useability addon for fvwm"
+    arch=('i686' 'x86_64')
+    url="https://github.com/Fvwm-Nightshade"
+    license=('GPL')
+    depends=('fvwm-cvs>=2.6.6' 'pyxdg' 'conky' 'xscreensaver' 'eterm' 'imagemagick' 'librsvg' 'stalonetray' 'cpufreqd' 'xorg-xwd' 'gksu')
+    makedepends=('unzip')
+    optdepends=('pcmanfm: lightwight filemanger' 'volumeicon: volumecontrol in systray' 'network-manager-applet: network controlling tool for systray')
+    provides=('Fvwm-Nightshade')
+    source="https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/archive/develop.zip"
+
+    package() {
+	  cd "$srcdir/Fvwm-Nightshade-develop"
+	  make prefix="$pkgdir/usr" sys_prefix="$pkgdir/usr" nocheck="yes" install
+    }
+    md5sums=('d898d21c95565ac329beec2b7c282df9')
+    ```
+
+3. Run makepkg
+
+    ```
+    $ makepkg
+    ```
+   
+4. Install Fvwm-Nightshade with root rights
+
+    The package is created in the previous generated directory
+    
+    ```
+    # pacman -U Fvwm-Nightshade-version-architecture.pkg.tar.xz
+    ```
+
 
 Now Fvwm-Nightshade is installed and you can login, change the base settings and enjoy.
 
