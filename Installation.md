@@ -240,6 +240,8 @@ If you want some packages from **recommended** and **useful** install them also.
 <h2><a name="InstallFNS">Step 3: Installing Fvwm-Nightshade</a></h2>
 We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
 
+### General
+
 1. download package from <https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop>
 2. unpack it and switch into the expanded directory
 
