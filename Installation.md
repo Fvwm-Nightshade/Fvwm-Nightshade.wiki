@@ -329,6 +329,8 @@ Now Fvwm-Nightshade is installed and you can login, change the base settings and
 <h2><a name="UnInstallFNS">Uninstalling Fvwm-Nightshade</a></h2>
 To remove Fvwm-Nightshade expect ~/.fvwm-nightshade run as root
 
+### General
+
 ```
 $ [sudo] make uninstall
 ```
@@ -345,6 +347,10 @@ to told make where Fvwm is located
 ```
 $ [sudo] make fvwm_path=<path_to_fvwm> uninstall
 ```
+
+### Arch-Linux
+
+Use the package manager to uninstall
 
 <h2><a name="Tips">Tips</a></h2>
 ###How to get the required packages
