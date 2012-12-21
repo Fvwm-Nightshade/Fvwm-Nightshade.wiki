@@ -156,7 +156,9 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
           ```
           2.) Generate the following file, named 'PKGBUILD'
           ```
-          # Maintainer: Your Name <youremail@domain.com>
+          # Pkgbuild script for Fvwm 2.6.6 cvs
+
+          # Maintainer: Bernhard Popp <fvwmnightshade@gmail.com>
           pkgname=fvwm-cvs
           pkgver=2.6.6
           pkgrel=1
@@ -172,8 +174,9 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
           options=('!emptydirs' '!makeflags')
           cvsroot=":pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm"
           cvsmod="fvwm"
-          
+
           build() {
+            sudo pacman -U  --asdeps http://arm.konnichi.com/2012/07/01/extra/os/x86_64/pyxdg-0.19-3-any.pkg.tar.xz
             cd $startdir/src
             msg "Connecting to fvwm.org CVS server....please enter 'guest'"
             cvs -d $cvsroot login
@@ -181,13 +184,18 @@ First of all you have to install Fvwm. We **strongly recommend** version >= 2.6.
             cvs -d $cvsroot co -r branch-2_6 $cvsmod
             cd $startdir/src/fvwm
             utils/configure_dev.sh
-              ./configure prefix=/usr
-              make && make install
+            ./configure prefix=/usr
+            make
+          }
+
+          package() {
+            cd "$srcdir/fvwm"
+            make prefix="$pkgdir/usr" install
           }
           ```
-          3.) Now you must run makepkg as root and the argument --asroot!
+          3.) Now you can run makepkg
           ```
-          $ sudo makepkg --asroot
+          $ makepkg
           ```
 
 5. Install Fvwm
