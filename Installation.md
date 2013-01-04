@@ -270,61 +270,66 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
     $ [sudo] make fvwm_path=<path_to_fvwm> install
     ```
 
-### Arch-Linux
-
-
-Build the package: 
-
-1. Create directory where you want to build the package and change to. 
-
+#### Debian Package (.deb)
+Run
     ```
-    $ mkdir -p /home/<your_user_name>/packages/fns
-    $ cd /home/<your_user_name>/packages/fns
+    $ [sudo] make deb
     ```
 
-2. Generate the following file, named 'PKGBUILD'
-
+A Debian package is created in the directory above. Install it with the two liner:
     ```
-    # Pkgbuild script for Fvwm-Nightshade
-
-    # Maintainer: Bernhard Popp <fvwmnightshade@gmail.com>
-
-    pkgname=Fvwm-Nightshade
-    pkgver=0.5.31
-    pkgrel=1
-    pkgdesc="user fiendly and flexible useability addon for fvwm"
-    arch=('i686' 'x86_64')
-    url="https://github.com/Fvwm-Nightshade"
-    license=('GPL')
-    depends=('fvwm-cvs>=2.6.6' 'pyxdg' 'conky' 'xscreensaver' 'eterm' 'imagemagick' 'librsvg' 'stalonetray' 'cpufreqd' 'xorg-xwd' 'gksu')
-    makedepends=('unzip')
-    optdepends=('pcmanfm: lightwight filemanger' 'volumeicon: volumecontrol in systray' 'network-manager-applet: network controlling tool for systray')
-    provides=('Fvwm-Nightshade')
-    source="https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/archive/develop.zip"
-
-    package() {
-	  cd "$srcdir/Fvwm-Nightshade-develop"
-	  make prefix="$pkgdir/usr" sys_prefix="$pkgdir/usr" nocheck="yes" install
-    }
-    md5sums=('d898d21c95565ac329beec2b7c282df9')
+    $ [sudo] dpkg -i fvwm-nightshade-<version>.deb
+    $ [sudo] apt-get -f install
     ```
 
-3. Run makepkg
-
+#### Redhat Package (.rpm)
+Type in the terminal
     ```
-    $ makepkg
-    ```
-   
-4. Install Fvwm-Nightshade with root rights
-
-    The package is created in the previous generated directory
-    
-    ```
-    # pacman -U Fvwm-Nightshade-version-architecture.pkg.tar.xz
+    $ [sudo] make rpm
     ```
 
+A rpm package is created in /home/<your_user_name>/redhat/RPMS/noarch/. Install it with
+Fedora/Redhat:
+    ```
+    $ [sudo] yum --nogpgcheck localinstall /home/<your_user_name>/redhat/RPMS/noarch/fvwm-nightshade_<version>_noarch.rpm
+    ```
 
-Now Fvwm-Nightshade is installed and you can login, change the base settings and enjoy.
+SuSE:
+    ```
+    $ [sudo] yast -i /home/<your_user_name>/redhat/RPMS/noarch/fvwm-nightshade_<version>_noarch.rpm
+    ```
+
+For others (dependencies must installed before):
+    ```
+    $ [sudo] rpm -ivh /home/<your_user_name>/redhat/RPMS/noarch/fvwm-nightshade_<version>_noarch.rpm
+    ```
+
+#### Arch Package (.pkg.tar.xz)
+Type in the terminal
+    ```
+    $ [sudo] make arch
+    ```
+
+The package is created in the directory above. Run as root
+    ```
+    $ [sudo] pacman -U fvwm-nightshade-<version>-any.pkg.tar.xz
+    ```
+Now Fvwm-Nightshade is installed. 
+
+If you haven't a graphical login manager copy system/.xinitrc into your home directory 
+```
+$ cp system/.xinitrc ~/
+```
+
+and start the xserver with
+```
+$ startx
+```
+
+change the base settings and enjoy.
+
+If you have a graphical login manager there's now a new entry "Fvwm-Nightshade" in your sessions dialog.
+Login, change the base settings and enjoy.
 
 <h2><a name="UnInstallFNS">Uninstalling Fvwm-Nightshade</a></h2>
 To remove Fvwm-Nightshade expect ~/.fvwm-nightshade run as root
