@@ -53,7 +53,7 @@ Here are the current features we've implemented:
   * Horizontal (Top) 
   * Vertical (Right)
   * G2like (Top & Bottom)
-* Different themes/decors (Clean, Ambience, Tribal, CrystalBalls and Air) which adapt automatically for any resolution. Can changed  on the fly without restart.
+* Different themes/decors (Clean, Ambience, Tribal, CrystalBalls and Air) which adapt automatically for any resolution. Can changed on the fly without restart.
 * 4 virtual desktop pages
 * Taskbar to show running apps per page
 * Create thumbs with mini icon and name for iconified applications instead of their icons
@@ -72,3 +72,4 @@ Here are the current features we've implemented:
 * Help messages for mouse bindings in titlebar, window, corners, sides  and icon with Shift-Alt-Ctrl + click. Also for key bindings with Shift-Alt-Ctrl + key
 * Switching focus between windows with Alt-Tab
 * Key bindings leaned on to the "bigger" DE's
+* Build support for deb, rpm and Arch packages
