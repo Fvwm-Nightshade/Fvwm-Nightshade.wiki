@@ -19,5 +19,16 @@
 </table>
 
 ## Default Screen
-<a href="images/Horizontal_Tribal_default.png"><img src="images/Horizontal_Tribal_default.png" width="256" align="top" alt="Default"></a>
-This is the default layout (Horizontal) and theme (Tribal) after the installation of Fvwm-Nightshade.
+<a href="images/Horizontal_Tribal_default.png"><img src="images/_Horizontal_Tribal_default.png" align="top" alt="Default"></a>
+This is the default layout (Horizontal) and theme (Tribal) after the installation of Fvwm-Nightshade. 
+
+## Additional Layouts
+<a href="images/G2like_Clean.png"><img src="images/_G2like_Clean.png" align="top" alt="G2like"></a>
+This layout named 'G2like' is based on Gnome 2 with a vector theme named 'Clean'.
+
+<a href="images/Vertical_Air.png"><img src="images/_Vertical_Air.png" align="top" alt="Vertical"></a>
+For widescreens the layout 'Vertical' gives you the most space. Used theme here is 'Air' based on KDEs Oxygen design.
+
+## Available Themes
+<a href="images/Themes.gif"><img src="images/Themes.gif" width="256" align="top" alt="Themes"></a>
+Five different themes available: Air, Ambience, Clean, CrystalBalls and Tribal
