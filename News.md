@@ -18,4 +18,15 @@
     </tr>
 </table>
 
-in creation
+### Saturday, 5th January 2013
+After adding rpm, deb and arch package support we start with beta testing now. The develop branch is stable enough for use. The master branch is more than out of date so please do not use it anymore (if you have did it ever ;).
+
+Missing parts in the develop branch are:
+* Some documentation
+* The layout choice in the configuration menu
+* Some cleanups
+* Some wallpapers
+
+We hope to release Fvwm-Nightshade in the next weeks, so stay tuned...
+
+_Your Fvwm-Nightshade Team_
