@@ -27,8 +27,15 @@ This is the default layout (Horizontal) and theme (Tribal) after the installatio
 This layout named 'G2like' is based on Gnome 2 with a vector theme named 'Clean'.
 
 <a href="images/Vertical_Air.png"><img src="images/_Vertical_Air.png" align="top" alt="Vertical"></a>
-For widescreens the layout 'Vertical' gives you the most space. Used theme here is 'Air' based on KDEs Oxygen design.
+For widescreens the layout 'Vertical' gives you the most space. Used theme here is 'Air'.
 
 ## Available Themes
 <a href="images/Themes.gif"><img src="images/Themes.gif" width="256" align="top" alt="Themes"></a>
-Five different themes available: Air, Ambience, Clean, CrystalBalls and Tribal
+Five different themes available: Air, Ambience, Clean, CrystalBalls and Tribal.
+
+## User Desktops
+<a href="images/Screen_BP_01.png"><img src="images/_Screen_BP_01.png" align="top" alt="Themes"></a>
+Bernhards 'Vertical' layout with additional Gkrellm on the right side and 'CrystalBalls' theme (Mac OSX like).
+
+<a href="images/Screen_TF.png"><img src="images/_Screen_TF.png" align="top" alt="Themes"></a>
+Thomas his desktop with 'Horizontal' layout and 'Tribal' theme.
