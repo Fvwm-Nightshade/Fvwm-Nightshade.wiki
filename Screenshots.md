@@ -19,5 +19,5 @@
 </table>
 
 ## Default Screen
-<a href="images/horizontal.png"><img src="images/horizontal.png" width="256" align="top" alt="Default"></a>
-Hier kommt dann der ganze Text
+<a href="images/Horizontal_Tribal_default.png"><img src="images/Horizontal_Tribal_default.png" width="256" align="top" alt="Default"></a>
+This is the default layout (Horizontal) and theme (Tribal) after the installation of Fvwm-Nightshade.
