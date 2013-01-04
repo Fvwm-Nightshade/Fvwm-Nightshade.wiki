@@ -353,9 +353,9 @@ to told make where Fvwm is located
 $ [sudo] make fvwm_path=<path_to_fvwm> uninstall
 ```
 
-### Arch-Linux
+### All others
 
-Use the package manager to uninstall
+Use the package manager to uninstall.
 
 <h2><a name="Tips">Tips</a></h2>
 ###How to get the required packages
@@ -387,6 +387,6 @@ http://rpm.pbone.net/
 
 http://www.rpmseek.com/index.html
 
-
+https://aur.archlinux.org
     
     
