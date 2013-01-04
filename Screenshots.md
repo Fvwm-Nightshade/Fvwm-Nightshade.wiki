@@ -39,3 +39,6 @@ Bernhards 'Vertical' layout with additional Gkrellm on the right side and 'Cryst
 
 <a href="images/Screen_TF.png"><img src="images/_Screen_TF.png" align="top" alt="Themes"></a>
 Thomas his desktop with 'Horizontal' layout and 'Tribal' theme.
+
+<a href="images/Screen_VirtBox_BP.png"><img src="images/_Screen_VirtBox_BP.png" align="top" alt="Themes"></a>
+Fvwm-Nightshade runs in a virtual machine very nice, too.
