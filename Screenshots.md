@@ -30,7 +30,7 @@ This layout named 'G2like' is based on Gnome 2 with a vector theme named 'Clean'
 For widescreens the layout 'Vertical' gives you the most space. Used theme here is 'Air'.
 
 ## Available Themes
-<a href="images/Themes.gif"><img src="images/Themes.gif" width="256" align="top" alt="Themes"></a>
+<a href="images/Themes.gif"><img src="images/_Themes.gif" align="top" alt="Themes"></a>
 Five different themes available: Air, Ambience, Clean, CrystalBalls and Tribal.
 
 ## User Desktops
