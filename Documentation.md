@@ -36,7 +36,12 @@
             <li><a href="#XDGApplicationMenus">XDG Application Menus</a></li>
             <li><a href="#Configuration">Configuration</a></li>
         </ul>
-        <li><a href="#USAGE">USAGE</a></li>
+        <li><a href="#Bindings">Bindings</a></li>
+        <ul>
+            <li><a href="#PersonalApplications">Personal Applications</a></li>
+            <li><a href="#XDGApplicationMenus">XDG Application Menus</a></li>
+            <li><a href="#Configuration">Configuration</a></li>
+        </ul>
     </ul>
     <li><a href="#UnInstallFNS">Uninstalling Fvwm-Nightshade</a></li>
     <li><a href="#Tips">Tips</a></li>
@@ -183,14 +188,14 @@ The Root menu is the main menu of *Fvwm-Nightshade*. You can call it in differen
 <h4><a name="PersonalApplications">Personal Applications</a></h4>
 The Personal Applications menu is for your favorite applications. As you open it the first entry is a FvwmScript tool to choose applications from the application menus found on the system.
 
-**Add an application**
+#####_Add an application_
 
 1. In the "Menu Folder" list choose a menu.
 2. In the "Menu Entries" list choose an application.
 3. Click on the "Add" button and the app appears in the "Personal Entries" list.
 4. To finish your selection click on the "Save" button.
 
-**Remove an application**
+#####_Remove an application_
 
 1. Choose an app to remove in the "Personal Entries" list.
 2. Click on the "Remove" button - the selected app disappears from the list.
@@ -214,13 +219,13 @@ How to use it see the fvwm-menu-desktop manpage or clicking on the "Help" button
 <h4><a name="Configuration">Configuration</a></h4>
 In this menu you find parts to configure the look and feel of **Fvwm-Nightshade**. But also some tools for Gtk and Qt applications.
 
-#####Fvwm
+#####_Fvwm_
 Here you can configure the animation how windows iconify/deiconify and how FvwmForm windows appear (font, color, background).
 
-#####Fvwm-Nightshade
+#####_Fvwm-Nightshade_
 Here you can configure the background, which theme you want, the look of your Gtk and Qt applications and the base settings of **Fvwm-Nightshade**.
 
-#####System
+#####_System_
 Here you can configure the keyboard, mouse, xscreensaver and, if you have a multi cpu system your CPU settings.
 
 <h4><a name="Help">Help</a></h4>
@@ -244,5 +249,79 @@ This menu point opens your favorite terminal set with **Fvwm-Nightshades** base 
 <h4><a name="Quit">Quit</a></h4>
 This menu gives you the possibility to restart, refresh, quit, suspend or hibernate **Fvwm-Nightshade**.
 
+<h3><a name="Bindings">Bindings</a></h3>
+**Fvwm-Nightshade** has some bindings for mouse and keyboard combinations. There are some for general and for theme related purpose. 
 
+Below they are all listed.
+
+<h4><a name="Mouse">Mouse</a></h4>
+Mouse bindings are assigned to areas:
+
+#####_Root Area_
+Button 1:   Root menu.
+
+Button 2:   Window list.
+
+Button 3:   Desktop menu.
+
+#####_Windows Area_
+Button 1:   Root menu with ALT + click.
+
+Button 2:   Drag + ALT moves window, raise or lower with ALT + click.
+
+#####_Windows Decoration Area_
+######Titlebar, corners and sides
+Button 1:   Drag moves window, maximize on double click.
+
+Button 2:   Drag moves window, raise or lower with click.
+
+Button 3:   WindowOpsTrimmed menu with click, MenuWindowOpsFull menu with ALT + click.
+
+Button 4/5: Rolling wheel on titlebar up/down shades/unshades.
+
+######Left Button
+Button 1: shows WindowOpsTrimmed menu.
+
+Button 2: shows Move to page menu.
+
+Button 3: shows WindowOps group menu.
+
+######Close Button
+Every button closes the window.
+
+######Maximize Button
+Button 1: maximize window.
+
+Button 2: maximize window vertically.
+
+Button 3: maximize window horizontally.
+
+######Minimize Button
+Button 1: iconify window.
+
+Button 2: iconify group of same window resources.
+
+Button 3: iconify/deiconify group of same window resources.
+
+#####_Anywhere_
+Button 4/5: Switch to page left/right with Shift-Ctrl + rolling wheel up/down anywhere.
+
+Button 4/5: Switch with active window to page left/right with Shift-Alt + rolling wheel up/down anywhere.
+
+#####_Help_
+With Shift-Ctrl-Alt + Click you get a help of each mouse binding. For example you hold Shift-Ctrl-Alt + click on the minimize button and get a messagebox with all minimize bindings.
+
+If you want to change them you have to edit the bindings in your favorite theme. Create a "themes" folder in the <user> directory and copy the complete theme directory into it. You can rename the theme folder or leave it as is. Then open the "decor" file and edit the mouse bindings. After loading your 
+customized theme by clicking its name in
+```
+Configuration -> Fvwm-Nightshade -> Decoration -> Decors
+```
+
+you have it ^^
+
+
+
+
+<h4><a name="RegenerateXDGMenu">Regenerate (XDG) Menu</a></h4>
+<h4><a name="RegenerateXDGMenu">Regenerate (XDG) Menu</a></h4>
 <h4><a name="RegenerateXDGMenu">Regenerate (XDG) Menu</a></h4>
