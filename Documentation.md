@@ -19,31 +19,32 @@
 </table>
 
 * Common
+<ul>
+    <li><a href="#DESCRIPTION">DESCRIPTION</a></li>
+    <li><a href="#USAGE">USAGE</a></li>
+    <ul>
+        <li><a href="#FirstStart">First Start</a></li>
+        <li><a href="#DesktopOrganisation">Desktop Organisation</a></li>
+        <ul>
+            <li><a href="#HorizontalLayout">Horizontal Layout</a></li>
+            <li><a href="#VerticalLayout">Vertical Layout</a></li>
+            <li><a href="#G2likeLayout">G2like Layout</a></li>
+        </ul>
+        <li><a href="#RootMenu">Root Menu</a></li>
+        <ul>
+            <li><a href="#PersonalApplications">Personal Applications</a></li>
+            <li><a href="#XDGApplicationMenus">XDG Application Menus</a></li>
+            <li><a href="#Configuration">Configuration</a></li>
+        </ul>
+        <li><a href="#USAGE">USAGE</a></li>
+    </ul>
+    <li><a href="#UnInstallFNS">Uninstalling Fvwm-Nightshade</a></li>
+    <li><a href="#Tips">Tips</a></li>
+</ul>
 * [Installation/Deinstallation](Installation "How to install/deinstall Fvwm-Nightshade")
 * [Tools](Tools "Used Tools in Fvwm-Nightshade")
 
 ****
-## Table of Content
-<ol>
-    <li><a href="#NAME">NAME</a></li>
-    <li><a href="#SYNOPSIS">SYNOPSIS</a></li>
-    <li><a href="#DESCRIPTION">DESCRIPTION</a></li>
-    <li><a href="#USAGE">USAGE</a></li>
-    <ol>
-        <li><a href="#FirstStart">First Start</a></li>
-        <li><a href="#USAGE">USAGE</a></li>
-        <li><a href="#USAGE">USAGE</a></li>
-        <li><a href="#USAGE">USAGE</a></li>
-    </ol>
-    <li><a href="#UnInstallFNS">Uninstalling Fvwm-Nightshade</a></li>
-    <li><a href="#Tips">Tips</a></li>
-</ol>
-
-<h2><a name="NAME">NAME</a></h2>
-fvwm-nightshade - a feature rich configuration for F? Virtual Window Manager (FVWM) for X11.
-
-<h2><a name="SYNOPSIS">SYNOPSIS</a></h2>
-None
 
 <h2><a name="DESCRIPTION">DESCRIPTION</a></h2>
 **Fvwm-Nightshade** aims to be a lightweight but feature rich and good looking configuration of Fvwm. It contains many useful things to make work and life easier with a flavour of a modern desktop. In this document you find how **Fvwm-Nightshade** is constructed, how to handle it, its’ bindings and how you can customize it (e.g. new themes or layouts).
@@ -51,20 +52,176 @@ None
 <h2><a name="USAGE">USAGE</a></h2>
 
 <h3><a name="FirstStart">First Start</a></h3>
-~~~~~~~~~~~
-*Fvwm-Nightshade* checks while your first login if +~/.fvwm-nightshade+ exist. 
-If not a setup dialog appears where you can change things like used theme 
-and font, which layout, default terminal and browser you want.
+**Fvwm-Nightshade** checks while your first login if ~/.fvwm-nightshade exist. If not a setup dialog appears where you can change things like used theme and font, which layout, default terminal and browser you want.
 
-After clicking "Apply & Save" your settings will be activated and 
-*Fvwm-Nightshade* is ready to use. If you want to change the settings 
-again you can do that over the menu point
-----
+After clicking "Apply & Save" your settings will be activated and **Fvwm-Nightshade** is ready to use. If you want to change the settings again you can do that over the menu point
+```
 Configuration -> Fvwm-Nightshade -> Fvwm-Nightshade-Setup
-----
+```
+
+<h3><a name="DesktopOrganisation">Desktop Organisation</a></h3>
+Three different desktop layouts available:
+* Horizontal (default)
+* Vertical
+* G2like (Gnome 2 based)
+
+You can change it via Fvwm-Nightshade-Setup or over the menu
+```
+Configuration -> Fvwm-Nightshade -> Decorations -> Layouts
+```
+
+Below each layout is described in detail.
+
+<h4><a name="HorizontalLayout">Horizontal Layout</a></h4>
+The *Horizontal Layout* has 3 elements at  the top of the screen. It consists from left to right.
+
+#####_The "Global Iconman" Taskbar_
+It is a vertical growing winlist holding each window on the current page as a horizontal bar labeled with the name and the title of each window. It moves down if the mouse hovers over the right vertical bar labeled with "Global Iconman". If the mouse hovers over one of the horizontal bars the 
+window related to this bar gets the focus.
+
+There are some mouse bindings available:
+* double clicking or scroll down on a bar iconify the window
+* double clicking or scroll up on a bar deiconify the window
+* right clicking  on a bar opens a windows operation menu
+
+#####_The Pager_
+It is a miniature illustration of the 4 virtual desktop pages (4x1) with mini windows. By clicking on each of the 4 segments you can change the page. Also you can move each window from one page to another with holding down the middle mouse button. If you hover over a mini window it shows the name 
+and the title of it.
+
+There are also some key combinations available:
+* _Shift-Ctrl_ and _Arrow_ key right/left switch to the next/previous page.
+* _Shift-Ctrl_ and _number_ 1-4 switch to page 1-4.
+* _Shift-Alt_ and _Arrow_ key right/left moves the active window to the next/previous page.
+* _Shift-Alt_ and _number_ 1-4 moves the active window to page 1-4.
+
+#####_The Panel_
+
+It contains from left to right:
+* The root menu. It opens by left clicking the **Fvwm-Nightshade** icon.
+* The systemtray with application applets. The amount of visible applets depends on the screen width. If more applets in the systray than representable a bar on the left and right side appears while hovering over the left or right end of the tray. With scrolling the mouse wheel you can move throug 
+the applets.
+* A cpu graph with percentage.
+* A Clock and date applet.
+
+The maximum size of a window is limited by Fvwm it’s EwmhBaseStruts. So it will maximum growing underneath the horizontal elements. You can use _Alt-F11_ to grow the window to the whole screen.
+
+
+<h4><a name="VerticalLayout">Vertical Layout</a></h4>
+The **Vertical Layout** has 3 elements on the right side of the screen. It consists from above to below:
+
+#####_The Panel_
+
+It contains from above to below:
+* A Clock and date applet.
+* A cpu graph with percentage.
+* The systemtray with application applets. The amount of visible applets depends on the screen width. If more applets in the systray than representable a bar on the left and right side appears while hovering over the left or right end of the tray. With scrolling the mouse wheel you can move through 
+the applets.
+* The root menu. It opens by left clicking the **Fvwm-Nightshade** icon.
+* The winlist. It opens a window with all windows by left clicking on the winlist icon.
+
+#####_The Pager_
+It is a miniature illustration of the 4 virtual desktop pages (2x2) with mini windows. By clicking on each of the 4 segments you can change the page. Also you can move each window from one page to another with holding down the middle mouse button. If you hover over a mini window it shows the name 
+and the title of it.
+
+There are also some key combinations available:
+* _Shift-Ctrl_ and _Arrow_ key right/left/up/down switch to the next/previous/upper/down page.
+* _Shift-Ctrl_ and _number_ 1-4 switch to page 1-4.
+* _Shift-Alt_ and _Arrow_ key right/left/up/down moves the active window to the next/previous/upper/down page.
+* _Shift-Alt_ and _number_ 1-4 moves the active window to page 1-4.
+
+#####_The "Global Iconman" Taskbar_
+
+It is a vertical growing winlist holding each window on the current page as a horizontal bar labeled with the name and the title of each window. It moves down if the mouse hovers over the left vertical bar labeled with "Global Iconman". If the mouse hovers over one of the horizontal bars the 
+window related to this bar gets the focus.
+
+There are some mouse bindings available:
+* double clicking or scroll down on a bar iconify the window.
+* double clicking or scroll up on a bar deiconify the window.
+* right clicking  on a bar opens a windows operation menu.
+
+The maximum size of a window is limited by Fvwm it’s EwmhBaseStruts. So it will maximum growing left to the vertical elements. You can use _Alt-F11_ to grow the window to the whole screen.
+
+
+<h4><a name="G2likeLayout">G2like Layout</a></h4>
+The **G2like** layout is based on the Gnome 2 layout. It consist two panels - one on the top and one on the bottom of the screen.
+
+#####_The Top Panel_
+
+This panel contains from left to right:
+* The root menu. It opens by left clicking the **Fvwm-Nightshade** icon.
+* The personal/favorite menu. It opens by left clicking the bookmark icon.
+* The systemtray with application applets. The amount of visible applets depends on the screen width. If more applets in the systray than representable a bar on the left and right side appears while hovering over the left or right end of the tray. With scrolling the mouse wheel you can move through 
+the applets.
+* A cpu graph with percentage.
+* A Clock and date applet.
+* The Exit menu. It opens by left clicking the exit icon.
+
+#####_The Bottom Panel_
+
+This panel contains from left to right:
+* The "Show desktop" button. It iconify/deiconify all windows on the current page.
+* The "Global Iconman" Taskbar. It is a winlist holding each window on the current page as a horizontal bar labeled with the name and the title of each window. If the mouse hovers over one of the horizontal bars the window related to this bar gets the focus.  
+    There are some mouse bindings available:
+    - double clicking or scroll down on a bar iconify the window.
+    - double clicking or scroll up on a bar deiconify the window.
+    - right clicking  on a bar opens a windows operation menu.
+
+* The Pager. It is a miniature illustration of the 4 virtual desktop pages (4x1) with mini windows. By clicking on each of the 4 segments you can change the page. Also you can move each window from one page to another with holding down the middle mouse button. If you hover over a mini window it shows the name and the title of it.  
+    There are also some key combinations available, too:
+    - _Shift-Ctrl_ and _Arrow_ key right/left switch to the next/previous page.
+    - _Shift-Ctrl_ and _number_ 1-4 switch to page 1-4.
+    - _Shift-Alt_ and _Arrow_ key right/left moves the active window to the next/previous page.
+    - _Shift-Alt_ and _number_ 1-4 moves the active window to page 1-4.
+
+The maximum size of a window is limited by Fvwm it’s EwmhBaseStruts. So it will maximum growing inbetween the two panels. You can use _Alt-F11_ to grow the window to the whole screen.
+
+<h3><a name="RootMenu">Root Menu</a></h3>
+The Root menu is the main menu of *Fvwm-Nightshade*. You can call it in different areas with mouse or key combinations:
+* In the root area with left click or with _Alt+F1_ or with the left _Window_ key.
+* In each window area or in an iconified windows with _Alt+left click_.
+
+<h4><a name="PersonalApplications">Personal Applications</a></h4>
+The Personal Applications menu is for your favorite applications. As you open it the first entry is a FvwmScript tool to choose applications from the application menus found on the system.
+
+**Add an application**
+
+1. In the "Menu Folder" list choose a menu.
+2. In the "Menu Entries" list choose an application.
+3. Click on the "Add" button and the app appears in the "Personal Entries" list.
+4. To finish your selection click on the "Save" button.
+
+**Remove an application**
+
+1. Choose an app to remove in the "Personal Entries" list.
+2. Click on the "Remove" button - the selected app disappears from the list.
+3. To finish your remove action click on the "Save" button.
+
+<h4><a name="XDGApplicationMenus">XDG Application Menus</a></h4>
+Below of the Personal Applications menu all XDG related application menus found on the system are listed. No, not all. Only the important ones. You can configure the choice with "Regenerate (XDG) Menu".
+
+<h4><a name="RegenerateXDGMenu">Regenerate (XDG) Menu</a></h4>
+The "Regenerate (XDG) Menu" point is to reconfigure or refresh the XDG application menus after software installation. 
+
+<table>
+    <tr>
+        <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
+        <td><strong>rpm-dist</strong> doesn't work at the moment. You must fix the following:
+                        <ul>
+                             <li>switch into the extracted fvwm or fvwm-snapshot folder</li>
+                             <li>add in configure.ac after line 1766: [TAB]bin/fvwm-menu-desktop-config.fpl</li>
+                             <li>rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in</li>
+                        </ul></td>
+                </tr>
+        </table>
 
 
 
 
+NOTE: If you want icons infront of the app names you should change the 
+default entry of "Converted Icon directory" from +\~/.fvwm/icons+ to 
++~/.fvwm-nightshade/icons+ because then the converted icons won't stored 
+in *Fvwm-Nightshade*s user home.
 
+How to use it see the fvwm-menu-desktop manpage or clicking on the "Help" 
+button.
 
