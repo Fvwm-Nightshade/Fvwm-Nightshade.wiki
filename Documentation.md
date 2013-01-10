@@ -20,8 +20,7 @@
 
 * Common
 <ul>
-    <li><a href="#DESCRIPTION">DESCRIPTION</a></li>
-    <li><a href="#USAGE">USAGE</a></li>
+    <li><a href="#USAGE">Usage</a></li>
     <ul>
         <li><a href="#FirstStart">First Start</a></li>
         <li><a href="#DesktopOrganisation">Desktop Organisation</a></li>
@@ -38,9 +37,8 @@
         </ul>
         <li><a href="#Bindings">Bindings</a></li>
         <ul>
-            <li><a href="#PersonalApplications">Personal Applications</a></li>
-            <li><a href="#XDGApplicationMenus">XDG Application Menus</a></li>
-            <li><a href="#Configuration">Configuration</a></li>
+            <li><a href="#Mouse">Mouse</a></li>
+            <li><a href="#Keys">Keys</a></li>
         </ul>
     </ul>
     <li><a href="#UnInstallFNS">Uninstalling Fvwm-Nightshade</a></li>
@@ -51,10 +49,7 @@
 
 ****
 
-<h2><a name="DESCRIPTION">DESCRIPTION</a></h2>
-**Fvwm-Nightshade** aims to be a lightweight but feature rich and good looking configuration of Fvwm. It contains many useful things to make work and life easier with a flavour of a modern desktop. In this document you find how **Fvwm-Nightshade** is constructed, how to handle it, its’ bindings and how you can customize it (e.g. new themes or layouts).
-
-<h2><a name="USAGE">USAGE</a></h2>
+<h2><a name="USAGE">Usage</a></h2>
 
 <h3><a name="FirstStart">First Start</a></h3>
 **Fvwm-Nightshade** checks while your first login if ~/.fvwm-nightshade exist. If not a setup dialog appears where you can change things like used theme and font, which layout, default terminal and browser you want.
