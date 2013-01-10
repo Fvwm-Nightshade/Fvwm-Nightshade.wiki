@@ -205,23 +205,44 @@ The "Regenerate (XDG) Menu" point is to reconfigure or refresh the XDG applicati
 <table>
     <tr>
         <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
-        <td><strong>rpm-dist</strong> doesn't work at the moment. You must fix the following:
-                        <ul>
-                             <li>switch into the extracted fvwm or fvwm-snapshot folder</li>
-                             <li>add in configure.ac after line 1766: [TAB]bin/fvwm-menu-desktop-config.fpl</li>
-                             <li>rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in</li>
-                        </ul></td>
-                </tr>
-        </table>
+        <td>If you want icons infront of the app names you should change the default entry of "Converted Icon directory" from ~/.fvwm/icons to ~/.fvwm-nightshade/icons because then the converted icons won't stored in Fvwm-Nightshades user home.</td>
+    </tr>
+</table>
+
+How to use it see the fvwm-menu-desktop manpage or clicking on the "Help" button.
+
+<h4><a name="Configuration">Configuration</a></h4>
+In this menu you find parts to configure the look and feel of **Fvwm-Nightshade**. But also some tools for Gtk and Qt applications.
+
+#####Fvwm
+Here you can configure the animation how windows iconify/deiconify and how FvwmForm windows appear (font, color, background).
+
+#####Fvwm-Nightshade
+Here you can configure the background, which theme you want, the look of your Gtk and Qt applications and the base settings of **Fvwm-Nightshade**.
+
+#####System
+Here you can configure the keyboard, mouse, xscreensaver and, if you have a multi cpu system your CPU settings.
+
+<h4><a name="Help">Help</a></h4>
+In this menu you’ll find many helps for Fvwm (websites, manpages), **Fvwm-Nightshade** and other programs like manpage viewers, online helps, etc.
+
+<h4><a name="FvwmModules">Fvwm Modules</a></h4>
+In this menu you can start and stop Fvwm modules on the fly.
+
+<h4><a name="WindowOperations">Window Operations</a></h4>
+**Fvwm-Nightshade** have different "WinOops" menus. You can call them on different places but here you find all of them ^^.
+
+<h4><a name="LockScreen">Lock Screen</a></h4>
+If you have configured xscreensaver you can activate the lock screen by clicking this menu point. Or with the keyboard shortcut _Alt+Ctrl+L_.
+
+<h4><a name="RunCommand">Run Command</a></h4>
+If you want to run a program you can open a mini window by clicking to enter your command. Or with _Alt+F2_.
+
+<h4><a name="Terminal">Terminal</a></h4>
+This menu point opens your favorite terminal set with **Fvwm-Nightshades** base setup.
+
+<h4><a name="Quit">Quit</a></h4>
+This menu gives you the possibility to restart, refresh, quit, suspend or hibernate **Fvwm-Nightshade**.
 
 
-
-
-NOTE: If you want icons infront of the app names you should change the 
-default entry of "Converted Icon directory" from +\~/.fvwm/icons+ to 
-+~/.fvwm-nightshade/icons+ because then the converted icons won't stored 
-in *Fvwm-Nightshade*s user home.
-
-How to use it see the fvwm-menu-desktop manpage or clicking on the "Help" 
-button.
-
+<h4><a name="RegenerateXDGMenu">Regenerate (XDG) Menu</a></h4>
