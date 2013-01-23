@@ -13,30 +13,26 @@
 <ul>
     <li><a href="Installation" Title="How to install/deinstall Fvwm-Nightshade">Installation/Deinstallation</a></li>
     <li><a href="Tools" Title="Used Tools in Fvwm-Nightshade">Tools</a>
-    <li>Common
-        <ul>
-            <li><a href="#Usage" Title="How to use Fvwm-Nightshade">Usage</a>
-                <ul>
-                    <li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
-                    <li><a href="#DesktopOrganisation" Title="Horizontal, Vertical & G2like Layout">Desktop Organisation</a></li>
-                    <li><a href="#RootMenu" Title="Personal Applications, Configuration, Help, WinOops">Root Menu</a></li>
-                    <li><a href="#Bindings" Title="Mouse and Keys">Bindings</a></li>
-                </ul>
-            </li>
-            <li><a href="#Configuration" Title="How Fvwm-Nightshade works">Configuration</a>
-                <ul>
-                    <li><a href="#Structure" Title="System and user parts">Structure</a></li>
-                    <li><a href="#LocationFiles" Title="Location of Files and their Function">Location of Files</a></li>
-                    <li><a href="#Startup" Title="Call Sequence while Startup">Startup</a></li>
-                    <li><a href="#Autostart" Title="Autostart of Applications">Autostart</a></li>
-                </ul>
-            </li>
-            <li><a href="#EnvSpec" Title="Global and Fvwm-Nightshade related Variables">Environment Specifications</a></li>
-            <li><a href="#Debug" Title="Possibilities to debug Fvwm-Nightshade">Debugging</a></li>
-            <li><a href="#Theme" Title="How to create a theme">Theme Creation</a></li>
-            <li><a href="#Layout" Title="How to create a theme">Layout Creation</a></li>
-        </ul>
-    </li>
+    <li>Usage
+		<ul>
+			<li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
+			<li><a href="#DesktopOrganisation" Title="Horizontal, Vertical & G2like Layout">Desktop Organisation</a></li>
+			<li><a href="#RootMenu" Title="Personal Applications, Configuration, Help, WinOops">Root Menu</a></li>
+			<li><a href="#Bindings" Title="Mouse and Keys">Bindings</a></li>
+		</ul>
+	</li>
+	<li><a href="#Configuration" Title="How Fvwm-Nightshade works">Configuration</a>
+		<ul>
+			<li><a href="#Structure" Title="System and user parts">Structure</a></li>
+			<li><a href="#LocationFiles" Title="Location of Files and their Function">Location of Files</a></li>
+			<li><a href="#Startup" Title="Call Sequence while Startup">Startup</a></li>
+			<li><a href="#Autostart" Title="Autostart of Applications">Autostart</a></li>
+		</ul>
+	</li>
+	<li><a href="#EnvSpec" Title="Global and Fvwm-Nightshade related Variables">Environment Specifications</a></li>
+	<li><a href="#Debug" Title="Possibilities to debug Fvwm-Nightshade">Debugging</a></li>
+	<li><a href="#Theme" Title="How to create a theme">Theme Creation</a></li>
+	<li><a href="#Layout" Title="How to create a theme">Layout Creation</a></li>
 </ul>
 <hr>
 +++
