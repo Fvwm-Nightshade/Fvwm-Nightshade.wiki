@@ -11,7 +11,7 @@
     </tr>
 </table>
 <ul>
-    <li><a href="Documentation" Title="Common usage of Fvwm-Nightshade">Common</a></li>
+    <li><a href="Documentation" Title="Common usage of Fvwm-Nightshade">Usage</a></li>
     <li><a href="Installation" Title="How to install/deinstall Fvwm-Nightshade">Installation/Deinstallation</a></li>
     <li>Tools
         <ul>
