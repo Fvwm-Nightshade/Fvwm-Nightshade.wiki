@@ -33,11 +33,11 @@
 	<li><a href="#Debug" Title="Possibilities to debug Fvwm-Nightshade">Debugging</a></li>
 	<li><a href="#Theme" Title="How to create a theme">Theme Creation</a></li>
 	<li><a href="#Layout" Title="How to create a theme">Layout Creation</a></li>
+    <li><a href="Tools" Title="Used Tools in Fvwm-Nightshade">Tools</a>
 </ul>
 <hr>
 +++
 
-[[Usage]]
 USAGE
 -----
 
