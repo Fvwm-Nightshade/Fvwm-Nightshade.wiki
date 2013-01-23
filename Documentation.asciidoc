@@ -451,6 +451,7 @@ Window related::
 |Alt-Ctrl + D|Hide/unhide all windows.
 |====
 
+
 Page related::
 +
 [cols="25%,75%",frame="none",grid="none"]
@@ -471,6 +472,7 @@ Page related::
 |Shift-Alt + Cursor up/down	|Switch to page up/down with active window (only used in Vertical Layout).
 |====
 
+
 General::
 +
 [cols="15%,85%",frame="none",grid="none"]
@@ -488,6 +490,7 @@ General::
 |Shift-Ctrl + F1	|Open full windows oops menu.
 |Shift-Ctrl + F2	|Launch FvwmConsole.
 |====
+
 
 Help::
 +
