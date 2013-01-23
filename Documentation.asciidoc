@@ -41,31 +41,6 @@
 <hr>
 +++
 
-fvwm-nightshade(1)
-==================
-:doctype: manpage
-
-NAME
-----
-
-fvwm-nightshade - a feature rich configuration for F? Virtual Window 
-Manager (FVWM) for X11.
-
-SYNOPSIS
---------
-
-None
-
-
-DESCRIPTION
------------
-
-*Fvwm-Nightshade* aims to be a lightweight but feature rich and good looking 
-configuration of Fvwm. It contains many useful things to make work and 
-life easier with a flavour of a modern desktop. In this document you find 
-how *Fvwm-Nightshade* is constructed, how to handle it, its’ bindings and 
-how you can customize it (e.g. new themes or layouts).
-
 [[Usage]]
 USAGE
 -----
