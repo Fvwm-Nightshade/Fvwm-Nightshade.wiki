@@ -18,7 +18,7 @@
     </tr>
 </table>
 
-* [Common](Documentation "Common usage of Fvwm-Nightshade")
+* [Usage](Documentation "Common usage of Fvwm-Nightshade")
 * Installation/Deinstallation
 <ul>
     <li><a href="#Dependencies">Dependencies</a></li>
