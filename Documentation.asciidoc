@@ -16,10 +16,12 @@
     <li>Common
         <ul>
             <li><a href="#Usage" Title="How to use Fvwm-Nightshade">Usage</a>
-                <li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
-                <li><a href="#DesktopOrganisation" Title="Horizontal, Vertical & G2like Layout">Desktop Organisation</a></li>
-                <li><a href="#RootMenu" Title="Root Menu Entries">Root Menu</a></li>
-                <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
+                <ul>
+                    <li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
+                    <li><a href="#DesktopOrganisation" Title="Horizontal, Vertical & G2like Layout">Desktop Organisation</a></li>
+                    <li><a href="#RootMenu" Title="Root Menu Entries">Root Menu</a></li>
+                    <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
+                </ul>
             </li>
             <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
             <li><a href="#FnsBuiltTraylist" Title="Tool to create a file with stalonetray apps">fns-built-trayapplist</a></li>
