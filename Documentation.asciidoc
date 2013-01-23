@@ -15,7 +15,12 @@
     <li><a href="Tools" Title="Used Tools in Fvwm-Nightshade">Tools</a>
     <li>Common
         <ul>
-            <li><a href="#Usage" Title="How to use Fvwm-Nightshade">Usage</a></li>
+            <li><a href="#Usage" Title="How to use Fvwm-Nightshade">Usage</a>
+                <li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
+                <li><a href="#DesktopOrganisation" Title="Horizontal, Vertical & G2like Layout">Desktop Organisation</a></li>
+                <li><a href="#RootMenu" Title="Root Menu Entries">Root Menu</a></li>
+                <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
+            </li>
             <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
             <li><a href="#FnsBuiltTraylist" Title="Tool to create a file with stalonetray apps">fns-built-trayapplist</a></li>
         </ul>
@@ -53,6 +58,7 @@ how you can customize it (e.g. new themes or layouts).
 USAGE
 -----
 
+[[FirstStart]]
 First Start
 ~~~~~~~~~~~
 *Fvwm-Nightshade* checks while your first login if +~/.fvwm-nightshade+ exist. 
@@ -66,7 +72,7 @@ again you can do that over the menu point
 Configuration -> Fvwm-Nightshade -> Fvwm-Nightshade-Setup
 ----
 
-
+[[DesktopOrganisation]]
 Desktop Organisation
 ~~~~~~~~~~~~~~~~~~~~
 Three different desktop layouts available:
