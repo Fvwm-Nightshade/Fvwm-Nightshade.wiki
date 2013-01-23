@@ -13,7 +13,7 @@
 <ul>
     <li><a href="Installation" Title="How to install/deinstall Fvwm-Nightshade">Installation/Deinstallation</a></li>
     <li><a href="Tools" Title="Used Tools in Fvwm-Nightshade">Tools</a>
-    <li>Common</li>
+    <li>Common
         <ul>
             <li><a href="#Usage" Title="How to use Fvwm-Nightshade">Usage</a></li>
             <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
