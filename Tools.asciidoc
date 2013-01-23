@@ -1,3 +1,4 @@
++++
 <table width="100%">
     <tr>
         <td><img src="images/icons/home.png" align="absmiddle" alt="Home"><a href="Home" title="Home"><strong>  Home</strong> </a></td>
@@ -21,7 +22,7 @@
     </li>
 </ul>
 <hr>
-
++++
 
 [[FnsFindIcon]]
 fns-find-icon(1)
