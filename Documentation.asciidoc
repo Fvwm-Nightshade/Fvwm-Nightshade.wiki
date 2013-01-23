@@ -436,7 +436,6 @@ Key bindings are also assigned to different parts:
 
 Window related::
 +
-[cols="10%,90%",frame="none",grid="none"]
 |====
 |Alt + F4	|Close active window.
 |Alt + F6	|Cycle between same resource windows.
