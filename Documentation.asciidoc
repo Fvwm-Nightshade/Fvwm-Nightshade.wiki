@@ -748,7 +748,7 @@ pager module or if you have other special things implemented.
 7. Then the menus following. Also needed mostly for the pager.
 
 You can test it easily by clicking your layout name under
-----
+------
 Configuration -> Fvwm-Nightshade -> Decoration -> Layouts
 ------
 
