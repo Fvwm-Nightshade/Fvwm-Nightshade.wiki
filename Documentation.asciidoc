@@ -453,7 +453,6 @@ Window related::
 
 Page related::
 +
-[cols="25%,75%",frame="none",grid="none"]
 |====
 |Shift-Ctrl + 1-4	|Switch to page 1-4.
 |Shift-Ctrl + cursor right/left	|Switch to page right/left.
@@ -474,7 +473,6 @@ Page related::
 
 General::
 +
-[cols="15%,85%",frame="none",grid="none"]
 |====
 |Print	|Screenshot of the whole desktop (page).
 |Alt + Print	|Screenshot of the active window.
@@ -496,7 +494,6 @@ Help::
 With Shift-Ctrl-Alt + a special key you get a message box with the related 
 key bindings (the same as with mouse bindings)
 +
-[cols="15%,85%",frame="none",grid="none"]
 |====
 |Shift-Ctrl-Alt + A	|Help message for all Alt bindings.
 |Shift-Ctrl-Alt + C	|Help message for all Ctrl bindings.
@@ -527,7 +524,6 @@ The user part is located in +~/.fvwm-nightshade+. Followed named as <user>.
 Location of Files and their Function
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 *<system>/bin* -> Executables.
-[cols="20%,80%",frame="none",grid="none"]
 |====
 |fvwm-nightshade    |start script.
 |fns-built-trayapplist    |python script for stalonetray to build applet list. Used for restoring applets after restart stalonetray.
@@ -538,7 +534,6 @@ Location of Files and their Function
 -
 
 *<system>/share/fvwm-nightshade/* -> System home of *Fvwm-Nightshade*.
-[cols="10%,90%",frame="none",grid="none"]
 |====
 |config            	|system wide configuration file.
 |fns-init           |initial config with the base functions.
@@ -561,7 +556,6 @@ Location of Files and their Function
 - 
 
 */usr/share/fvwm/* -> Scripts which must resides in Fvwm's directory
-[cols="20%,80%",frame="none",grid="none"]
 |====
 |FNS-BaseSetup            		|Fvwm-Nightshade base setup (FvwmForm script).
 |FvwmScript-CPU-Performance    	|cpufreq settings tool (FvwmForm script).
@@ -579,7 +573,6 @@ Location of Files and their Function
 -
 
 *~/.fvwm-nightshade/* -> the user home directory (<user>)
-[cols="20%,80%",frame="none",grid="none"]
 |====
 |.autostart			|optional file with application commands.
 |.FNS-BaseSetup		|config file of FNS-BaseSetup.
@@ -649,7 +642,6 @@ Global Variables
 ~~~~~~~~~~~~~~~~
 There are some *Fvwm-Nightshade* specific variables. Valid in the shell and 
 Fvwm namespace:
-[cols="20%,80%",frame="none",grid="none"]
 |====
 |FVWM_USERDIR    	|It holds the user directory ~/.fvwm-nightshade.
 |FNS_SYSTEMDIR    	|It contains the system path to the shared files of Fvwm-Nightshade - /usr/local/share/fvwm-nightshade or /usr/share/fvwm-nightshade.
@@ -664,7 +656,6 @@ the system config and .settings file.
 
 config::
 +
-[cols="20%,80%",frame="none",grid="none"]
 |====
 |$[infostore.wallpaper_dir]    	|The wallpaper directory located in $[FVWM_USERDIR]/wallpapers.
 |$[infostore.fvwm_wallpaper]    |The current wallpaper located in $[FVWM_USERDIR]/.wallpaper.
@@ -675,7 +666,6 @@ config::
 
 settings::
 +
-[cols="20%,80%",frame="none",grid="none"]
 |====
 |$[infostore.used_theme]        |The actual theme. Changed dynamically via FuncChangeDecor.
 |$[infostore.used_banner]       |Banner image for FvwmBanner.
@@ -693,7 +683,6 @@ DEBUGING
 If you want to debug something there are some functions available you can 
 use to get output in +~/.xsessions-error+:
 
-[cols="30%,70%",frame="none",grid="none"]
 |====
 |FuncPrintDbgMsg <string or value>     |This prints debug message but only if you have set FNS_DEBUG to 1 in <system>/share/fvwm-nightshade/fns-init.
 |FuncPrintMsg <name> <string or value> |This function prints normal messages. Yo can use it for normal messages.
@@ -704,7 +693,6 @@ THEME CREATION
 --------------
 A theme consists of the following parts either in +<system>/share/fvwm-nightshade/themes/<name>/+ 
 or +<user>/themes/<name>/+:
-[cols="10%,90%",frame="none",grid="none"]
 |====
 |colorsets  |Colorsets of decorations, menus, modules etc.
 |decor      |Styles of titlebar, buttons, menus and theme related mouse bindings.
