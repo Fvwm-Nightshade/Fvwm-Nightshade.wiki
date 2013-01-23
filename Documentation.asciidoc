@@ -19,12 +19,22 @@
                 <ul>
                     <li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
                     <li><a href="#DesktopOrganisation" Title="Horizontal, Vertical & G2like Layout">Desktop Organisation</a></li>
-                    <li><a href="#RootMenu" Title="Root Menu Entries">Root Menu</a></li>
-                    <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
+                    <li><a href="#RootMenu" Title="Personal Applications, Configuration, Help, WinOops">Root Menu</a></li>
+                    <li><a href="#Bindings" Title="Mouse and Keys">Bindings</a></li>
                 </ul>
             </li>
-            <li><a href="#FnsStartApp" Title="Tool to start a list of apps">fns-start-programs</a></li>
-            <li><a href="#FnsBuiltTraylist" Title="Tool to create a file with stalonetray apps">fns-built-trayapplist</a></li>
+            <li><a href="#Configuration" Title="How Fvwm-Nightshade works">Configuration</a>
+                <ul>
+                    <li><a href="#Structure" Title="System and user parts">Structure</a></li>
+                    <li><a href="#LocationFiles" Title="Location of Files and their Function">Location of Files</a></li>
+                    <li><a href="#Startup" Title="Call Sequence while Startup">Startup</a></li>
+                    <li><a href="#Autostart" Title="Autostart of Applications">Autostart</a></li>
+                </ul>
+            </li>
+            <li><a href="#EnvSpec" Title="Global and Fvwm-Nightshade related Variables">Environment Specifications</a></li>
+            <li><a href="#Debug" Title="Possibilities to debug Fvwm-Nightshade">Debugging</a></li>
+            <li><a href="#Theme" Title="How to create a theme">Theme Creation</a></li>
+            <li><a href="#Layout" Title="How to create a theme">Layout Creation</a></li>
         </ul>
     </li>
 </ul>
@@ -248,7 +258,7 @@ The maximum size of a window is limited by Fvwm it’s EwmhBaseStruts. So
 it will maximum growing inbetween the two panels. You can use _Alt-F11_ to 
 grow the window to the whole screen.
 
-
+[[RootMenu]]
 Root Menu
 ~~~~~~~~~
 The Root menu is the main menu of *Fvwm-Nightshade*. You can call it in 
@@ -349,7 +359,7 @@ Quit
 This menu gives you the possibility to restart, refresh, quit, suspend or 
 hibernate *Fvwm-Nightshade*.
 
-
+[[Bindings]]
 Bindings
 ~~~~~~~~
 *Fvwm-Nightshade* has some bindings for mouse and keyboard combinations. 
@@ -513,13 +523,14 @@ To change the key bindings to your own needs copy +<system>/share/fvwm-nightshad
 in the <user> directory and edit it. After a restart of *Fvwm-Nightshade* 
 the new key bindings are available.
 
-
+[[Configuration]]
 CONFIGURATION
 -------------
 In the following chapters we describe where you find what, how and which 
 files are loaded, how you can debug problems and how you can customize 
 *Fvwm-Nightshade*.
 
+[[Structure]]
 Structure of Fvwm-Nightshade
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 *Fvwm-Nightshade* is splitted in a system and an user part.
@@ -529,6 +540,7 @@ related). In the followed named as <system>.
 
 The user part is located in +~/.fvwm-nightshade+. Followed named as <user>.
 
+[[Location]]
 Location of Files and their Function
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 *<system>/bin* -> Executables.
@@ -604,7 +616,7 @@ Location of Files and their Function
 
 *<user>/themes/* -> Optional user themes directory.
 
-
+[[Startup]]
 Call Sequence while Startup
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 The first file which is called while startup is +<system>/bin/fvwm-nightshade+. 
@@ -625,6 +637,7 @@ This works with themes and layouts, too. If you create under +~/.fvwm-nightshade
 the directory structures of themes/layouts as in the +<system>/share/fvwm-nightshade+ 
 you can build themes or layouts by your own (see THEME and LAYOUT CREATION below).
 
+[[Autostart]]
 Autostart of Applications
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 *Fvwm-Nightshade* has the possibility to start applications while startup 
@@ -642,7 +655,7 @@ and add your app like
 + I Test (x nm-applet) exec exec nm-applet
 -----
 
-
+[[EnvSpec]]
 ENVIRONMENT SPECIFICATIONS
 --------------------------
 
@@ -685,7 +698,7 @@ settings::
 |$[SplashOn]                	|Run Banner at startup.
 |====
 
-
+[[Debug]]
 DEBUGING
 --------
 If you want to debug something there are some functions available you can 
@@ -696,7 +709,7 @@ use to get output in +~/.xsessions-error+:
 |FuncPrintMsg <name> <string or value> |This function prints normal messages. Yo can use it for normal messages.
 |====
 
-
+[[Theme]]
 THEME CREATION
 --------------
 A theme consists of the following parts either in +<system>/share/fvwm-nightshade/themes/<name>/+ 
@@ -728,7 +741,7 @@ Configuration -> Fvwm-Nightshade -> Decoration -> Decors
 ------
 and can be tested by clicking on the name easily.
 
-
+[[Layout]]
 LAYOUT CREATION
 ---------------
 Layouts are a summary of different parts of modules like FvwmPager, FvwmButtons 
