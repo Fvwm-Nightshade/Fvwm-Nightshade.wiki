@@ -18,7 +18,6 @@
     </tr>
 </table>
 
-* [Usage](Documentation "Common usage of Fvwm-Nightshade")
 * Installation/Deinstallation
 <ul>
     <li><a href="#Dependencies">Dependencies</a></li>
@@ -28,6 +27,7 @@
     <li><a href="#UnInstallFNS">Uninstalling Fvwm-Nightshade</a></li>
     <li><a href="#Tips">Tips</a></li>
 </ul>
+* [Usage](Documentation "Common usage of Fvwm-Nightshade")
 * [Tools](Tools "Used Tools for Fvwm-Nightshade")
 
 ***
