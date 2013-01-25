@@ -12,7 +12,6 @@
 </table>
 <ul>
     <li><a href="Installation" Title="How to install/deinstall Fvwm-Nightshade">Installation/Deinstallation</a></li>
-    <li><a href="Tools" Title="Used Tools in Fvwm-Nightshade">Tools</a>
     <li>Usage
 		<ul>
 			<li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
