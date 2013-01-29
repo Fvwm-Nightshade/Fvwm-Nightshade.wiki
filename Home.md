@@ -53,7 +53,7 @@ Here are the current features we've implemented:
   * Horizontal (Top) 
   * Vertical (Right)
   * G2like (Top & Bottom)
-* Different themes/decors (Clean, Ambience, Tribal, CrystalBalls and Air) which adapt automatically for any resolution. Can changed on the fly without restart.
+* Different themes/decors (Clean, Ambience, FlatTab, Tribal, CrystalBalls and Air) which adapt automatically for any resolution. Can changed on the fly without restart.
 * 4 virtual desktop pages
 * Taskbar to show running apps per page
 * Create thumbs with mini icon and name for iconified applications instead of their icons
