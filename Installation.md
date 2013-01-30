@@ -329,6 +329,7 @@ The package is created in the directory above. Run as root
     ```
 Now Fvwm-Nightshade is installed. 
 
+#### xinitrc
 If you haven't a graphical login manager copy system/.xinitrc into your home directory 
 ```
 $ cp doc/xinitrc-example ~/.xinitrc
