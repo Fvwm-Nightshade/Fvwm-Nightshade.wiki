@@ -18,6 +18,20 @@
     </tr>
 </table>
 
+### Wednesday, 30th January 2013
+* Our homepage is now available (in english and german):
+[http://fvwm-nightshade.github.com/Fvwm-Nightshade/](http://fvwm-nightshade.github.com/Fvwm-Nightshade/)
+
+
+* Master is updated to release **0.6**! We are now ready to release ^^.
+
+In the next days we will anounce on different places and hope you enjoy it :-)
+
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 ### Saturday, 5th January 2013
 After adding rpm, deb and arch package support we start with beta testing now. The develop branch is stable enough for use. The master branch is more than out of date so please do not use it anymore (if you have did it ever ;).
 
@@ -28,5 +42,3 @@ Missing parts in the develop branch are:
 * Some wallpapers
 
 We hope to release Fvwm-Nightshade in the next weeks, so stay tuned...
-
-_Your Fvwm-Nightshade Team_
