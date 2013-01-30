@@ -278,7 +278,7 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
     <table>
         <tr>
             <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
-            <td>You should keep the package you've installed for deinstallation because "make uninstall" must run from there to delete all installed files. Sorry for that inconvenience.
+            <td>You should keep the package you've installed for deinstallation because "make uninstall" must run from there to delete all installed files completely. Sorry for that inconvenience.
             </td>
         </tr>
     </table>
