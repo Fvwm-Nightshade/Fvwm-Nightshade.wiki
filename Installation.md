@@ -247,7 +247,7 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
 
 ### General
 
-1. download package from <https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop>
+1. download package from [our homepage](http://fvwm-nightshade.github.com/Fvwm-Nightshade/)
 2. unpack it and switch into the expanded directory
 
     <table>
