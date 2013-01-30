@@ -331,7 +331,7 @@ Now Fvwm-Nightshade is installed.
 
 If you haven't a graphical login manager copy system/.xinitrc into your home directory 
 ```
-$ cp system/.xinitrc ~/
+$ cp doc/xinitrc-example ~/.xinitrc
 ```
 
 and start the xserver with
