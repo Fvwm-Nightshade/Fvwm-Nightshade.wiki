@@ -275,6 +275,14 @@ We are now at that point to install Fvwm-Nightshade. Are you ready? ok, go …
     $ [sudo] make fvwm_path=<path_to_fvwm> install
     ```
 
+    <table>
+        <tr>
+            <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
+            <td>You should keep the package you've installed for deinstallation because "make uninstall" must run from there to delete all installed files. Sorry for that inconvenience.
+            </td>
+        </tr>
+    </table>
+
 #### Debian Package (.deb)
 Run
     ```
@@ -337,9 +345,12 @@ If you have a graphical login manager there's now a new entry "Fvwm-Nightshade" 
 Login, change the base settings and enjoy.
 
 <h2><a name="UnInstallFNS">Uninstalling Fvwm-Nightshade</a></h2>
-To remove Fvwm-Nightshade expect ~/.fvwm-nightshade run as root
+To remove Fvwm-Nightshade expect ~/.fvwm-nightshade do the following
 
 ### General
+Unpack the package you've installed (you know, we've told you that while installing) and switch into the expanded directory.
+
+Run as root
 
 ```
 $ [sudo] make uninstall
@@ -360,7 +371,7 @@ $ [sudo] make fvwm_path=<path_to_fvwm> uninstall
 
 ### All others
 
-Use the package manager to uninstall.
+Use the package manager to uninstall Fvwm-Nightshade.
 
 <h2><a name="Tips">Tips</a></h2>
 ###How to get the required packages
