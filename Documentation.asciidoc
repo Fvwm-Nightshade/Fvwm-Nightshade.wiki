@@ -40,10 +40,9 @@
 [[Faq]]
 FAQ (Frequently Ask Questions)
 ------------------------------
-
-1. Does Fvwm-Nightshade overwrite or destroy a current Fvwm configuration::
-+
-No. It has it's own directory ~/.fvwm-nightshade for user configuration. Also it has it's own login entry in a graphical login manager like GDM or KDM. So you can run Fvwm-Nightshade parallel to Fvwm.
+[qanda]
+Does Fvwm-Nightshade overwrite or destroy a current Fvwm configuration::
+    No. It has it's own directory ~/.fvwm-nightshade for user configuration. Also it has it's own login entry in a graphical login manager like GDM or KDM. So you can run Fvwm-Nightshade parallel to Fvwm.
 
 +++
 <hr>
