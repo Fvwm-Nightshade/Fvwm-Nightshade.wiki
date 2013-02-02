@@ -27,7 +27,7 @@
     <li><a href="#UnInstallFNS">Uninstalling Fvwm-Nightshade</a></li>
     <li><a href="#Tips">Tips</a></li>
 </ul>
-* [Usage](Documentation "Common usage of Fvwm-Nightshade")
+* [FAQ / Usage](Documentation "FAQ and common usage of Fvwm-Nightshade")
 * [Tools](Tools "Used Tools for Fvwm-Nightshade")
 
 ***
