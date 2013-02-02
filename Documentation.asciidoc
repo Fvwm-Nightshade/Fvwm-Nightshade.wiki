@@ -11,8 +11,9 @@
     </tr>
 </table>
 <ul>
+    <li><a href="#Faq" Title="Frequently asked Questions">FAQ</a></li>
     <li><a href="Installation" Title="How to install/deinstall Fvwm-Nightshade">Installation/Deinstallation</a></li>
-    <li>Usage
+    <li><a href="#Usage" Title="How to use Fvwm-Nightshade">Usage</a>
 		<ul>
 			<li><a href="#FirstStart" Title="First Start of Fvwm-Nightshade">First Start</a></li>
 			<li><a href="#DesktopOrganisation" Title="Horizontal, Vertical & G2like Layout">Desktop Organisation</a></li>
@@ -38,10 +39,10 @@
 +++
 
 [[Faq]]
-FAQ (Frequently Ask Questions)
-------------------------------
+FAQ (Frequently asked Questions)
+--------------------------------
 [qanda]
-Does Fvwm-Nightshade overwrite or destroy a current Fvwm configuration::
+1. Does Fvwm-Nightshade overwrite or destroy a current Fvwm configuration?::
     No. It has it's own directory ~/.fvwm-nightshade for user configuration. Also it has it's own login entry in a graphical login manager like GDM or KDM. So you can run Fvwm-Nightshade parallel to Fvwm.
 
 +++
