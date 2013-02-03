@@ -49,7 +49,7 @@ Ok, Fvwm-Nightshade isn't complete (which environment is that ...) but with the 
 
 ## Features
 Here are the current features we've implemented:
-* Has it's own configuration directory ~/.fvwm-nightshade. So you can use it parallel to an existing Fvwm configuration
+* Own configuration directory ~/.fvwm-nightshade. So you can use it parallel to an existing Fvwm configuration
 * Own entry "Fvwm-Nightshade" in graphical login managers
 * Different layouts which fits automatically for any desktop resolution:
   * Horizontal (Top) 
