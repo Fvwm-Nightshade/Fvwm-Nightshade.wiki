@@ -18,6 +18,38 @@
     </tr>
 </table>
 
+
+### Friday, 8th March 2013
+We're working on the localization. The following languages will be implemented:
+* German
+* Spanish
+* French
+* Russian
+* Italian (unsafe but intended)
+
+On source code side all is finished. Next the translation files follows.
+
+After that we will release it with some bugfixes. d=
+
+Another point is our branching system. We have decided to change it a little bit in the next time:
+* Main branches are all **release-x.x** where bugfixes will be integrated only.
+* The _stable_ develop branch is **master**. Here new but finished features will be implemented.
+* The _unstable_ develop branch is **develop**. This one _can be_ usable. But for those who want to test new feature should use the **master** branch.
+* Temporary branches for bugfixes or new feature are labeled with "bugfix_[bugtracker-number]" or "feature_[name_of_the_feature]"
+
+Jep, that's it for now ...
+
+_Your Fvwm-Nightshade Team_
+
+***
+
+### Sunday, 3rd February 2013
+We're proud to announce our first release of Fvwm-Nightshade :-)
+
+Enjoy!
+
+***
+
 ### Wednesday, 30th January 2013
 * Our homepage is now available (in english and german):
 [http://fvwm-nightshade.github.com/Fvwm-Nightshade/](http://fvwm-nightshade.github.com/Fvwm-Nightshade/)
@@ -26,9 +58,6 @@
 * Master is updated to release **0.6**! We are now ready to release ^^.
 
 In the next days we will anounce on different places and hope you enjoy it :-)
-
-
-_Your Fvwm-Nightshade Team_
 
 ***
 
