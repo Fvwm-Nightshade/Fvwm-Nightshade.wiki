@@ -25,7 +25,19 @@ Two big projects are in progress at the moment:
 
 * Localization. German, Spanish and French are nearly finished now (need only some reviews). Russian will follow in the next weeks (hopefully). Unfortunately Italian must be canceled because we haven't found anyone who can translate it for us. Sorry ...
 
-* The FNS-Nanomoids - little useful desktop applets based on Sebaros Minimoids. They are smaller than the original and have some new features. 60% are finished: Pagina - a video player, Playa - a music player, both based on mplayer; Kalende - a calender; DriveInn - a little automounter; Meteo - a weather applet; Yard - a quick access to six folders or apps. Inpreparation: Nucleu - a cpu economy viewer based on cpufreq; Chrono - a digital clock with alarm & date. But the big part comes now: how to configure them (over config files) and how use these FvwmScripts more than once. A nice feature will be that the user can raise all active Nanomoids with a key combination on top, cycle through with Alt-TAB and after interaction lower them back. Nice? We think so ;-)
+* The FNS-Nanomoids - little useful desktop applets based on Sebaros Minimoids. They are smaller than the original and have some new features. 60% are finished: 
+    * **Pagina** - a video player
+    * **Playa** - a music player, both based on mplayer
+    * **Kalende** - a calender
+    * **DriveInn** - a little automounter
+    * **Meteo** - a weather applet
+    * **Yard** - a quick access to six folders or apps. 
+
+    In preparation: 
+    * **Nucleu** - a cpu economy viewer based on cpufreq
+    * **Chrono** - a digital clock with alarm & date. 
+
+    But the big part comes now: how to configure them (over config files) and how use these FvwmScripts more than once. A nice feature will be that the user can raise all active Nanomoids with a key combination on top, cycle through with Alt-TAB and after interaction lower them back. Nice? We think so ;-)
 
 Jo, that's it from the Nightshade front. See ya ^^
 
