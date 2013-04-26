@@ -18,6 +18,19 @@
     </tr>
 </table>
 
+### Friday, 26th April 2013
+Sorry for that long time of silence but we're still working on Fvwm-Nightshade ^^
+
+Two big projects are in progress:
+*Localization. German, Spanish and French are nearly finished now (need only some reviews). Russian will follow in the next weeks (hopefully). Unfortunately Italian must be canceled because we haven't found anyone who can translate it for us. Sorry ...
+*The Nanomoids - little useful desktop applets based on Sebaros Minimoids. 60% are finished. But the big part comes now: how to configure them and how use the scripts more than once. A nice feature will be that the user can raise all active Nanomoids with a key combination on top, cycle through with Alt-TAB and after interaction lower them back. Nice? We think so ;-)
+
+Jo, that's it from the Nightshade front. See ya ^^
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 
 ### Friday, 8th March 2013
 We're working on the localization. The following languages will be implemented:
@@ -36,10 +49,6 @@ Another point is our branching system. We have decided to change it a little bit
 * The _stable_ develop branch is **master**. Here new but finished features will be implemented.
 * The _unstable_ develop branch is **develop**. This one _can be_ usable. But for those who want to test new feature should use the **master** branch.
 * Temporary branches for bugfixes or new feature are labeled with "bugfix_[bugtracker-number]" or "feature_[name_of_the_feature]"
-
-Jep, that's it for now ...
-
-_Your Fvwm-Nightshade Team_
 
 ***
 
