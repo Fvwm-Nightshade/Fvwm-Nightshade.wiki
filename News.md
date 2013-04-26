@@ -27,7 +27,7 @@ Two big projects are in progress at the moment:
 
 * **FNS-Nanomoids** - little useful desktop applets based on Sebaros Minimoids. They are smaller than the original and have some new features. 60% are finished: 
     * **Pagina** - a video player
-    * **Playa** - a music player, both based on mplayer
+    * **Plaia** - a music player, both based on mplayer
     * **Kalende** - a calender
     * **DriveInn** - a little automounter
     * **Meteo** - a weather applet
