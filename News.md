@@ -23,9 +23,9 @@ Sorry for that long time of silence but we're still working on Fvwm-Nightshade ^
 
 Two big projects are in progress at the moment:
 
-* Localization. German, Spanish and French are nearly finished now (need only some reviews). Russian will follow in the next weeks (hopefully). Unfortunately Italian must be canceled because we haven't found anyone who can translate it for us. Sorry ...
+* **Localization** - German, Spanish and French are nearly finished now (need only some reviews). Russian will follow in the next weeks (hopefully). Unfortunately Italian must be canceled because we haven't found anyone who can translate it for us. Sorry ...
 
-* The FNS-Nanomoids - little useful desktop applets based on Sebaros Minimoids. They are smaller than the original and have some new features. 60% are finished: 
+* **FNS-Nanomoids** - little useful desktop applets based on Sebaros Minimoids. They are smaller than the original and have some new features. 60% are finished: 
     * **Pagina** - a video player
     * **Playa** - a music player, both based on mplayer
     * **Kalende** - a calender
