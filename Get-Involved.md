@@ -33,7 +33,7 @@ If you like to design themes or other eye candies become a part of our team!
 By providing useful and up-to-date documentation, you would help us by writing Howtos and other not available documentation. 
 
 ### Translation
-At the moment all in Fvwm-Nightshade is english. Translations (Documentation and po files) are more than very welcome ^^
+At the moment Fvwm-Nightshade supports English, German, French and Spanish. Other translations (Documentation and po files) are more than very welcome ^^
 
 
 If you want to join our team, send us an email to <fvwmnightshade@gmail.com> or take part of our Mailinglists. We would be happy to hear from you!
