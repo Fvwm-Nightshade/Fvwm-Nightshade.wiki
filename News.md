@@ -18,6 +18,21 @@
     </tr>
 </table>
 
+### Sunday, 9th June 2013
+Hi all!
+
+Version 0.6.5 is out now! It's a minor update with
+* Localization support for German, French and Spanish.
+* Some bugfixes
+
+Unfortunately Russian hasn't get it into this release. Perhaps next time. Sorry ...
+
+Hope you like it :-)
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 ### Friday, 26th April 2013
 Sorry for that long time of silence but we're still working on Fvwm-Nightshade ^^
 
@@ -39,12 +54,7 @@ Two big projects are in progress at the moment:
 
     But the big part comes now: how to configure them (over config files) and how use these FvwmScripts more than once. A nice feature will be that the user can raise all active Nanomoids with a key combination on top, cycle through with Alt-TAB and after interaction lower them back. Nice? We think so ;-)
 
-Jo, that's it from the Nightshade front. See ya ^^
-
-_Your Fvwm-Nightshade Team_
-
 ***
-
 
 ### Friday, 8th March 2013
 We're working on the localization. The following languages will be implemented:
