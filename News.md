@@ -25,7 +25,7 @@ Version 0.6.5 is out now! It's a minor update with
 * Localization support for German, French and Spanish.
 * Some bugfixes
 
-Unfortunately Russian hasn't get it into this release. Perhaps next time. Sorry ...
+Unfortunately Russian hasn't got it into this release. Perhaps next time. Sorry ...
 
 Hope you like it :-)
 
