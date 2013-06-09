@@ -35,8 +35,6 @@ Also we have changed our branching system now:
 * The _unstable_ develop branch is **develop**. This one _can be_ usable. But for those who want to test new feature should use the **master** branch.
 * Temporary branches for bugfixes or new feature are labeled with "bugfix_[bugtracker-number]" or "feature_[name_of_the_feature]"
 
-The wiki pages will be updated as soon as possible.
-
 _Your Fvwm-Nightshade Team_
 
 ***
