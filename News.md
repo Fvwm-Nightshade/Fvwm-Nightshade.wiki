@@ -18,6 +18,20 @@
     </tr>
 </table>
 
+### Saturday, 15th June 2013
+Hi all!
+
+We have released Version 0.6.6. It's a small bugfix release but with two good improvements: 
+
+1. The Global Iconman is often flipping uncontrolled which was very annoying. Now never. 
+2. At the first menu creation with 'Regenerate XDG menu(s)' it was unclear what options have to set to get correct application menu(s). Now we've set the right initial values.
+
+Hope this helps :-)
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 ### Sunday, 9th June 2013
 Hi all!
 
@@ -34,8 +48,6 @@ Also we have changed our branching system now:
 * The _stable_ develop branch is **master**. Here new but finished features will be implemented.
 * The _unstable_ develop branch is **develop**. This one _can be_ usable. But for those who want to test new feature should use the **master** branch.
 * Temporary branches for bugfixes or new feature are labeled with "bugfix_[bugtracker-number]" or "feature_[name_of_the_feature]"
-
-_Your Fvwm-Nightshade Team_
 
 ***
 
