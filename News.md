@@ -18,9 +18,27 @@
     </tr>
 </table>
 
-### Saturday, 15th June 2013
-Hi all!
+### Wednesday, 10th July 2013
+Hi there!
 
+A new Bugfix and Enhancement Release 0.6.7 is out!
+The new changes are:
+* Enhanced uninstall routine for generic installation - an install list will be created, so keeping the sources of the installed version never needed anymore.
+* It is now possible to install Fvwm-Nightshade locally if the user hasn't root rights. Good for testing. ^^
+* Also an installation without the login file can be done if no display-manger is available.
+* We have exchanged Esetroot with feh because of the poor availability of eterm package in different distribution repositories.
+
+One drop of bitterness for Arch user exist:
+
+FvwmScript-CPU-Performance not working because cpufrequtils are exchanged with cpupower and this have to be implemented first. Sorry for that.
+
+The Wiki will be updated in the next days. So stay tuned :-)
+
+_Your Fvwm-Nightshade Team_
+
+***
+
+### Saturday, 15th June 2013
 We have released Version 0.6.6. It's a small bugfix release but with two good improvements: 
 
 1. The Global Iconman is often flipping uncontrolled which was very annoying. Now never. 
@@ -28,13 +46,9 @@ We have released Version 0.6.6. It's a small bugfix release but with two good im
 
 Hope this helps :-)
 
-_Your Fvwm-Nightshade Team_
-
 ***
 
 ### Sunday, 9th June 2013
-Hi all!
-
 Version 0.6.5 is out now! It's a minor update with
 * Localization support for German, French and Spanish.
 * Some bugfixes
