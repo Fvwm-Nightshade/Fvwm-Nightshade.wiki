@@ -18,8 +18,22 @@
     </tr>
 </table>
 
+### Friday, 6th September 2013
+Hi!
+
+A short update ...
+
+In the develop version (master branch) FVWM 2.6.5 is now supported! But with the Xdg menu feature from the CVS version of FVWM ^^
+
+Also a great new feature - smart maximize - with one click on the maximize button the window maximizing to the largest possible area of the page. Big thanks to Andreas Hoenen!
+
+And ... Gentoo build support will be added soon!
+
+We have tested the develop version of Fvwm-Nightshade on the newest Ubuntu, Fedora and Arch distribution without problems. So ... test it :-)
+
+_Your Fvwm-Nightshade Team_
+
 ### Wednesday, 10th July 2013
-Hi there!
 
 A new Bugfix and Enhancement Release 0.6.7 is out!
 The new changes are:
@@ -33,8 +47,6 @@ One drop of bitterness for Arch user exist:
 FvwmScript-CPU-Performance not working because cpufrequtils are exchanged with cpupower and this have to be implemented first. Sorry for that.
 
 The Wiki will be updated in the next days. So stay tuned :-)
-
-_Your Fvwm-Nightshade Team_
 
 ***
 
