@@ -33,6 +33,8 @@ We have tested the develop version of Fvwm-Nightshade on the newest Ubuntu, Fedo
 
 _Your Fvwm-Nightshade Team_
 
+***
+
 ### Wednesday, 10th July 2013
 
 A new Bugfix and Enhancement Release 0.6.7 is out!
