@@ -18,6 +18,21 @@
     </tr>
 </table>
 
+### Monday, 14th October 2013
+Hi all,
+
+the new release is moving closer and closer! The only thing is the translations for German, French and Spanish. Then it's ready :-)
+
+If someone wants to help with French or Spanish translation send us an email to <fvwmnightshade@gmail.com>.
+
+We would be happy about it ^^
+
+For testing use the [develop branch](https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop) here on Github.
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 ### Friday, 6th September 2013
 Hi!
 
@@ -30,8 +45,6 @@ Also a great new feature - smart maximize - with one click on the maximize butto
 And ... Gentoo build support will be added soon!
 
 We have tested the develop version of Fvwm-Nightshade on the newest Ubuntu, Fedora and Arch distribution without problems. So ... test it :-)
-
-_Your Fvwm-Nightshade Team_
 
 ***
 
