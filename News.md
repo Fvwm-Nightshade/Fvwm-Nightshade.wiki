@@ -21,6 +21,28 @@
 ### Monday, 14th October 2013
 Hi all,
 
+We're proud to announce a new Bugfix and enhancement release of Fvwm-Nightshade!
+
+Changes of 0.6.8:
+* Works now with FVWM 2.6.5 without loosing new Xdg menu support from CVS version.
+* Own XDG applications menu with it's own directory files.
+* Revised fvwm-menu-desktop GUI with help windows for each configuration section.
+* Feature 'smart maximize' - moves and resizes a current window to the largest free area of a desktop/page.Thanks to Andreas Hoenen.
+* New set of icons for menus and internal apps to remove wm-icons dependency because this package isn't available in all distributions and of its' unscalability. Also special thanks to Alessandro Roncone who gives us the permission to use his Awoken icons (http://www.deviantart.com/art/AwOken-163570862).
+* Support for Gentoo installation. Thanks to Sebastian Luncan who create the ebuild.
+* Right click menu for Conky clock and CPU applet in panel to restart them on error.
+
+Enjoy
+
+_Your Fvwm-Nightshade Team_
+
+The Wiki will be updated in the next days.
+
+***
+
+### Monday, 14th October 2013
+Hi all,
+
 the new release is moving closer and closer! The only thing is the translations for German, French and Spanish. Then it's ready :-)
 
 If someone wants to help with French or Spanish translation send us an email to <fvwmnightshade@gmail.com>.
@@ -28,8 +50,6 @@ If someone wants to help with French or Spanish translation send us an email to 
 We would be happy about it ^^
 
 For testing use the [develop branch](https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop) here on Github.
-
-_Your Fvwm-Nightshade Team_
 
 ***
 
