@@ -26,5 +26,5 @@ This is the official stable branch where only bug fixing will be done.
 ## Master (https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/master)
 In this tree the _stable_ development system can be found. Here are all new stable features implemented and can be tested without crashes hopefully.
 
-## Develop (https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/master)
+## Develop (https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/tree/develop)
 In this tree the current developing is taking place. It could be stable but we recommended the Master branch if new features want be tested.
