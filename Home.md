@@ -49,6 +49,7 @@ Ok, Fvwm-Nightshade isn't complete (which environment is that ...) but with the 
 
 ## Features
 Here are the current features we've implemented:
+* Works now with FVWM 2.6.5 but with full support of Xdg menus like in CVS version
 * Own configuration directory ~/.fvwm-nightshade. So you can use it parallel to an existing Fvwm configuration
 * Own entry "Fvwm-Nightshade" in graphical login managers
 * Different layouts which fits automatically for any desktop resolution:
@@ -63,16 +64,23 @@ Here are the current features we've implemented:
 * Dynamic menus
   * Wallpaper thumb browser
   * Personal menu (Favorites)
+  * Help pages
+  * Icon size is adapted automatically to used size in fvwm-menu-desktop created menu(s)
 * Different config tools
   * For base settings (Font, layouts, etc)
-  * Governor-tool to handle cpufreq
+  * Governor-tool to handle cpufreq settings
   * useful set of GUI tools to configure the global system (Gtk+, Qt, mouse, keyboard, etc)
 * Animation control of window moves
 * Configurable Splash screen
 * Simple "Run" command with FvwmForm
 * Autostart possibility (starting apps while startup)
-* Help messages for mouse bindings in titlebar, window, corners, sides  and icon with Shift-Alt-Ctrl + click. Also for key bindings with Shift-Alt-Ctrl + key
+* Help messages for mouse bindings in titlebar, window, corners, sides  and icons/thumbnails. Also for key bindings.
 * Switching focus between windows with Alt-Tab (forward) / Shift-Alt-Tab (backward)
 * Key bindings leaned on to the "bigger" DE's
-* Build support for deb, rpm and Arch packages
+* Build support for deb, rpm, Arch and Gentoo packages
+* Possibility to install Fvwm-Nightshade without root permissions
 * Localization support for German, French and Spanish
+* Smart maximize windows - move and resize windows to the largest free area of a desktop/page
+* New set of vector icons for menus and internal apps to exchange wm-icons
+* Own XDG applications menu with it's own directory files
+* New fvwm-menu-desktop GUI with help windows
