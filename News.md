@@ -29,7 +29,7 @@ Changes of 0.6.8:
 * Revised fvwm-menu-desktop GUI with help windows for each configuration section.
 * Feature 'smart maximize' - moves and resizes a current window to the largest free area of a desktop/page.Thanks to Andreas Hoenen.
 * New set of icons for menus and internal apps to remove wm-icons dependency because this package isn't available in all distributions and of its' unscalability. Also special thanks to Alessandro Roncone who gives us the permission to use his Awoken icons (http://www.deviantart.com/art/AwOken-163570862).
-* Support for Gentoo installation. Thanks to Sebastian Luncan who create the ebuild.
+* Support for Gentoo installation. Thanks to Sebastian Luncan who creates the ebuild.
 * Right click menu for Conky clock and CPU applet in panel to restart them on error.
 
 Enjoy
