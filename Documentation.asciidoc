@@ -923,7 +923,7 @@ or in the StartFunction with
 
 AUTHORS
 -------
-(C) 2013 by the Fvwm-Nightshade team <fvwmnightshade@gmail.com>.
+(C) 2013 by the Fvwm-Nightshade team fvwmnightshade@gmail.com.
 
 
 COPYRIGHT
