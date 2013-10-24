@@ -18,7 +18,7 @@
     </tr>
 </table>
 
-### Monday, 14th October 2013
+### Monday, 21st October 2013
 Hi all,
 
 We're proud to announce a new Bugfix and enhancement release of Fvwm-Nightshade!
