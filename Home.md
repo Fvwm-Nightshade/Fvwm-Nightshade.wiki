@@ -83,4 +83,4 @@ Here are the current features we've implemented:
 * Smart maximize windows - move and resize windows to the largest free area of a desktop/page
 * New set of vector icons for menus and internal apps to exchange wm-icons
 * Own XDG applications menu with it's own directory files
-* New fvwm-menu-desktop GUI with help windows
+* Revised fvwm-menu-desktop GUI with help windows
