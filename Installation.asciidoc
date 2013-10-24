@@ -214,8 +214,8 @@ The package is created in the previous generated directory. Run
 ----
 
 [[InstallFNS]]
-Installation of Fvwm-Nightshade
--------------------------------
+Step 2: Installing Fvwm-Nightshade
+----------------------------------
 1. Download package from http://fvwm-nightshade.github.io/Fvwm-Nightshade.
 2. Unpack it and switch into the expanded directory.
 +
