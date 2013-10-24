@@ -37,6 +37,7 @@ Enjoy
 _Your Fvwm-Nightshade Team_
 
 The Wiki will be updated in the next days.
+[Edit:] Done.
 
 ***
 
