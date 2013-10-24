@@ -1,0 +1,533 @@
++++
+<table width="100%">
+    <tr>
+        <td><img src="images/icons/home.png" align="absmiddle" alt="Home"><a href="Home" title="Home"><strong>  Home</strong> </a></td>
+        <td><img src="images/icons/news.png" align="absmiddle" alt="News"><a href="News" title="News"><strong>  News</strong> </a></td>
+        <td><img src="images/icons/screenshots.png" align="absmiddle" alt="Screenshots"><a href="Screenshots" title="Screenshots"><strong>  Screenshots</strong> </a></td>
+        <td><img src="images/icons/downloads.png" align="absmiddle" alt="Downloads"><a href="Downloads" title="Downloads"><strong>  Downloads</strong> </a></td>
+        <td><img src="images/icons/documentation.png" align="absmiddle" alt="Documentation"><a href="Documentation" title="Documentation"><strong>  Documentation</strong> </a></td>
+        <td><img src="images/icons/community.png" align="absmiddle" alt="Community"><a href="Community" title="Community"><strong>  Community</strong> </a></td>
+        <td><img src="images/icons/get-involved.png" align="absmiddle" alt="Get-Involved"><a href="Get-Involved" title="Get Involved"><strong>  Get Involved</strong> </a></td>
+    </tr>
+</table>
+<ul>
+    <li>Installation/Deinstallation</li>
+    <ul>
+        <li><a href="#Dependencies" Title="Which packages are needed">Dependencies</a></li>
+        <li><a href="#InstallFvwm" Title="How to install Fvwm">Step 1: Installing Fvwm</a></li>
+        <li><a href="#InstallFNS" Title="How to install Fvwm-Nightshade">Step 2: Installing Fvwm-Nightshade</a></li>
+        <li><a href="#UnInstallFNS" Title="How to uninstall Fvwm-Nightshade">Uninstalling Fvwm-Nightshade</a></li>
+        <li><a href="#Tips" Title="How to get required packages">Tips</a></li>
+    </ul>
+    <li><a href="Documentation" Title="FAQ and common usage of Fvwm-Nightshade">FAQ / Usage</a></li>
+    <li><a href="Tools" Title="Used Tools for Fvwm-Nightshade">Tools</a>
+</ul>
+<hr>
++++
+
+Fvwm-Nightshade is based on Fvwm but for full functionality you have to 
+install more than Fvwm. Below all dependencies are listed.
+
+[[Dependencies]]
+Dependencies
+------------
+We have divided them into 3 groups:
+
+Required - _absolutely needed for proper work_
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* *Fvwm >= 2.6.5* (compiled with all features if possible.)
+* *python-xdg* (for menu creation with fvwm-menu-desktop)
+* *xterm* (for some functions like displaying man pages, tailing .xsession-errors, …)
+* http://conky.sourceforge.net/[*conky*] (for clock/date, cpu graph)
+* *xscreensaver* (for locking desk, screensaver)
+* *feh* (for displaying wallpapers)
+* *ImageMagick* (needed for thumbnailing, menu icons, …)
+* *librsvg2* (fvwm-menu-desktop need this library to convert svg icons)
+* http://stalonetray.sourceforge.net/[*stalonetray*] (needed for the Systemtray)
+* *cpufreq** (needed for the governor tool to control cpu states)
+* *x11-apps* (A collection of common X Window System applications)
+* *gksu/Beesu* (wrapper around su to let you have a graphic interface)
+
+* unfortunatelly not usable in Arch at the moment. They have changed from
+cpufrequtils to cpupower but it's not supported at the moment
+-> see issue https://github.com/Fvwm-Nightshade/Fvwm-Nightshade/issues/40[#40] in the bugtracker.
+
+Recommended - _important but indispensable to life_
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* *networkmanager-gnome* (to have a network controlling tool resides in the systray)
+* http://softwarebakery.com/maato/volumeicon.html[*volumeicon*] (volume control in the systray)
+* *pcmanfm* (fast and lightweight filemanager with automount support)
+
+Useful - _nice to have_
+~~~~~~~~~~~~~~~~~~~~~~~
+* https://aur.archlinux.org/packages.php?ID=57955[*fdpowermon*] (important for notebooks - simple perl script to show the battery state)
+* *gnome-bluetooth* (shows the bluetooth state in the systray)
+* *pm-utils* (needed for suspend and hibernate)
+* *LxAppearance* (makes it easily possible to change Gtk application styles)
+* *qt-config for qt3/4* (Qt style changer)
+* http://en.wikipedia.org/wiki/X_Neural_Switcher[*xneurs*] (tool to change all around keyboard like language, layout, etc)
+
+[[InstallFvwm]]
+Step 1: Installing Fvwm
+-----------------------
+First of all you have to install Fvwm. Since Fvwm-Nightshade 0.6.8 the 
+official version 2.6.5 can be taken. All earlier versions need Fvwm 2.6.6 from CVS!
+
+Get latest Fvwm
+~~~~~~~~~~~~~~~
+. from distribution if available
+. from Fvwm homepage
+* open http://www.fvwm.org/download/ and download latest release
+* unpack it
+. from Fvwm CVS:
+* Open http://www.fvwm.org/documentation/dev_cvs.php
+* Do the Initial Setup
+* Checking Out Source Code:
++
+----
+$ cvs -d :pserver:anonymous@cvs.fvwm.org:/home/cvs/fvwm co -r branch-2_6 fvwm
+----
+
+If distribution package is not available (1. and 3.)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1. Prepare environment
+.. rpm:
+* follow instructions under http://www.fvwm.org/documentation/dev_creating_rpms.php -
+_"Before you Begin"_ and install the listed packages (don't forget *rpm-build* ^^).
+* next step is _"Where rpms will be created"_. Create file +~/.rpmmacros+ with one line:
++
+----
+%_topdir /home/<your_user_home>/redhat
+----
+* read _"Creating binary and source rpm packages"_ but wait ...
++
+++++
+<table>
+    <tr>
+        <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
+        <td><strong>rpm-dist</strong> doesn't work at the moment. You must fix the following:
+            <ul>
+                 <li>switch into the extracted fvwm or fvwm-snapshot folder</li>
+                 <li>add in configure.ac after line 1766: [TAB]bin/fvwm-menu-desktop-config.fpl</li>
+                 <li>rename bin/fvwm-menu-desktop-config.fpl into bin/fvwm-menu-desktop-config.fpl.in</li>
+            </ul></td>
+    </tr>
+</table>
+++++
+
+.. deb:
+* it's mostly easier to do "2. Building the Tree" before installing packages because the
+absent packages/dev-libs are in braces in the "no" lines at the end of the summary ;)
+* if +X11/Intrinsic.h+ not found while make you need package *libXt-dev*, too.
+
+.. Arch:
++
+* Download the Fvwm-Nightshade package from http://fvwm-nightshade.github.io/Fvwm-Nightshade and unpack it. * Create directory where you want to build the package and change to it
++
+----
+$ mkdir -p /home/<your_user_name>/packages/fvwm
+$ cd /home/<your_user_name>/packages/fvwm
+----
++
+* next step: "3. Compile Fvwm".
+
+2. Building the Tree
++
+execute in the terminal
++
+----
+$ utils/configure_dev.sh
+----
++
+++++
+<table>
+    <tr>
+        <td><img src="images/icons/note.png" align="middle" alt="Note"</td>
+        <td>You can ignore <tt>"With GNOME libs support in FvwmGtk? no: Can't find working gnome-config"</tt> because <p>Fvwm wants <strong>Gtk+ Version 1</strong> which is obsolete since ages and newer distributions don't has it anymore.</p></td>
+    </tr>
+</table>
+++++
+
+3. Compile Fvwm
+. deb:
+
+* run
++
+----
+$ ./configure --prefix=/usr
+----
+* after that
++
+----
+$ make deb-inplace
+----
+
+. rpm
++
+* run
++
+----
+$ make rpm-dist
+----
+
+. Arch
++
+build the package:
++
+* Copy from the unpacked Fvwm-Nightshade directory arch/PKGBUILD_FVWM into the created Fvwm directory, rename it to PKGBUILD
++
+----
+$ makepkg -s
+----
++
+* enter password _"guest"_ for CVS login and wait until package is built.
+
+Install Fvwm
+~~~~~~~~~~~~
+To install Fvwm you need root rights!
+
+. from distribution
++
+Use the package manager
+. from Fvwm homepage
+.. rpm
++
+The package is located under /home/<your_user_name>/redhat/RPMS/i386/
++
+----
+# rpm -ivh /home/<your_user_name>/redhat/RPMS/i386/fvwm-2.6.x-0.<date>.i386.rpm
+----
+.. deb
++
+The package is created one level higher than the fvwm folder
++
+----
+# dpkg -i ../<path_to_fvwm>/fvwm-2.6.x-0.<date>.i386.deb
+----
+.. Arch
++
+The package is created in the previous generated directory. Run
++
+----
+# pacman -U fvwm-cvs-2.6.x-1-<architecture>.pkg.tar.xz
+----
+
+[[InstallFNS]]
+Installation of Fvwm-Nightshade
+-------------------------------
+1. Download package from http://fvwm-nightshade.github.io/Fvwm-Nightshade.
+2. Unpack it and switch into the expanded directory.
++
+++++
+<table>
+    <tr>
+        <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
+        <td>Don't use file-roller because the tool cannot handle unix rights in zip files.
+        <p>Use unzip instead.</p></td>
+    </tr>
+</table>
+++++
+
+3. Switch into the unpacked directory.
+4. Now you have different possibilities to install Fvwm-Nightshade:
+
+General
+~~~~~~~
+Fvwm-Nightshade will be installed to */usr/local by default*. So root
+permissions are required. Run
+
+----
+# make install
+----
+
+If you want to install Fvwm-Nightshade to *another directory* you can 
+change the prefix:
+
+----
+# make prefix=<other_dir> install
+----
+
+If you *haven't installed a display-manager* like GDM you can add the option
++displaymanager=no+ to the make call:
+
+----
+# make install displaymanager=no
+----
+
+If *Fvwm is installed in another directory* then /usr/share/fvwm you have
+to told make where because there are some scripts which have to be installed
+into Fvwm. 
+
+----
+# make fvwm_path=<path_to_fvwm> install
+----
+
+If you *haven't root rights* you can install Fvwm-Nightshade locally. All you
+need is a directory e.g. ~/.local with write permissions. Also an entry in 
+your PATH variable in your .bashrc, .bash_profile or .profile like
+
+----
+PATH=$PATH:$HOME/.local/bin
+----
+
+Now you can install Fvwm-Nightshade with the following make call:
+
+----
+$ make prefix=~/.local install local=yes
+----
+
+Don't forget to install the following required packages:
+
+* *python-xdg* (normally installed on most systems. Look for 'pyxdg')
+* *xterm* (normally installed with xserver but some distributions swapped it out in a seperate package)
+* *conky*
+* *xscreensaver*
+* *feh*
+* *ImageMagick*
+* *librsvg2* (fvwm-menu-desktop need this library to convert svg icons)
+* *stalonetray* (not in all distributions available. See xref:Tips[Tips])
+* *cpufreq* (nedded for the Governor tool to control cpu states)
+* *x11-apps* (A collection of common X Window System applications)
+* *gksu/Beesu* (wrapper around su to let you have a graphic interface)
+
+If you want some packages from *_recommended_* and *_useful_* install them also. If you have problems to get some packages see also xref:Tips[Tips].
+
+deb
+~~~
+Run
+
+----
+# make deb
+----
+
+A Debian package is created in the directory above. Install it with the two liner:
+
+----
+# dpkg -i fvwm-nightshade-<version>.deb
+# apt-get -f install
+----
+
+rpm
+~~~
+Type in the terminal
+
+----
+# make rpm
+----
+
+A rpm package is created in /home/<your_user_name>/redhat/RPMS/noarch/. Install it with
+
+Fedora/Redhat:
+
+----
+# yum --nogpgcheck localinstall /home/<your_user_name>/redhat/RPMS/noarch/fvwm-nightshade_<version>_noarch.rpm
+----
+
+SuSE:
+
+----
+# yast -i /home/<your_user_name>/redhat/RPMS/noarch/fvwm-nightshade_<version>_noarch.rpm
+----
+
+For others (dependencies must installed before):
+
+----
+# rpm -ivh /home/<your_user_name>/redhat/RPMS/noarch/fvwm-nightshade_<version>_noarch.rpm
+----
+
+Arch
+~~~~
+Type in the terminal
+
+----
+# make arch
+----
+
+The package is created in the directory above. Run as root
+
+----
+# pacman -U fvwm-nightshade-<version>-any.pkg.tar.xz
+----
+
+Gentoo
+~~~~~~
+An additional overlay repository for custom ebuilds which are not in the official
+Portage is needed. It will be set over the +PORTDIR_OVERLAY+ variable in 
+/etc/portage/make.conf. The normal personal per-machine overlay is /usr/local/portage.
+But another could used also.
+
+The Fvwm-Nightshade ebuild has to be created from the template in gentoo/.
+Also the dist package for the installation. This can done this with one step.
+
+Type in the terminal:
+
+----
+$ make gentoo-prepare
+----
+
+The make rule creates the dist package ../fvwm-nightshade-<version>.tar.gz and adds 
+the current version of the downloaded package to the ebuild name and saves it in 
+the current directory.
+
+A sub directory 'fvwm-nightshade' in the category 'x11-themes' have to be created
+(if you use the overlay /usr/local/portage you need root permissions!):
+
+----
+$|# mkdir -p <overlay_directory>/x11-themes/fvwm-nightshade
+----
+
+Copy the versioned fvwm-nightshade ebuild into your personal overlay repository:
+
+----
+$|# cp fvwm-nightshade-<version>.ebuild <overlay_directory>/x11-themes/fvwm-nightshade/
+----
+
+Copy the dist package as root to /usr/portage/disfiles:
+
+----
+# cp ../fvwm-nightshade-<version>.tar.gz /usr/portage/distfiles/
+----
+
+Create the manifest:
+
+----
+$|# ebuild --force <overlay_directory>/x11-themes/fvwm-nightshade/fvwm-nightshade-<version>.ebuild digest
+----
+
+Unmask the package with your system architecture -> \~x86 or ~amd64 :
+
+----
+# echo x11-themes/fvwm-nightshade ~x86 >> /etc/portage/package.keywords
+----
+
+Install Fvwm-Nightshade with
+
+----
+# emerge x11-themes/fvwm-nightshade
+----
+
+Perhaps you need some additional USEs. Emerge told you which. Echo them into /etc/portage/package.use:
+
+----
+# echo "<USEs>" >> /etc/portage/package.use
+----
+
+Emerge again.
+
+
+Fvwm-Nightshade is installed. Congratulation!
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+If you haven't a graphical login manager copy xinitrc template into your home directory 
+
+----
+$ cp <system>/share/doc/fvwm-nightshade/xinitrc-example ~/.xinitrc
+----
+
+or add the following line to your .xinitrc:
+
+----
+exec fvwm-nightshade
+----
+
+and start the xserver with
+
+----
+$ startx
+----
+
+Change the base settings and enjoy.
+
+If you have a graphical login manager there's now a new entry "Fvwm-Nightshade" in your sessions dialog.
+Login, change the base settings and enjoy.
+
+If you have installed Fvwm-Nightshade locally and want to use a display-manager copy (with root rights) 
+fvwm-nightshade.desktop-example from the doc directory to /usr/share/xsessions:
+
+----
+# cp <system>/share/doc/fvwm-nightshade/fvwm-nightshade.desktop-example /usr/share/xsessions/fvwm-nightshade.desktop
+----
+
+[[UnInstallFNS]]
+Deinstallation
+--------------
+General
+~~~~~~~
+To remove Fvwm-Nightshade expect ~/.fvwm-nightshade run as root
+
+----
+# make uninstall
+----
+
+If you have installed Fvwm-Nightshade to another directory you have to change the prefix:
+
+----
+# make prefix=<other_dir> uninstall
+----
+
+That applies for local installation without root rights, too.
+
+Also, if Fvwm is installed in another directory then /usr/share/fvwm you have
+to told make where Fvwm is located
+
+----
+# make fvwm_path=<path_to_fvwm> uninstall
+----
+
+Since 0.6.7 'make install' creates an install log. For previous versions which haven't this
+file you must use
+
+----
+# make uninstall-alternative
+----
+
+It checks the default installation locations and try to uninstall all installed files. Maybe
+some files won't found. Excuse the inconvenience.
+    
+For all others use the package management system.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[[Tips]]
+Tips
+----
+
+How to get the required packages
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Some distributions haven't all packages in their main repositories. But you can get them
+over some other ways.
+
+*OpenSuse:*
+http://software.opensuse.org/search
+
+To install a downloaded package use yast (as root) to solve package dependencies with
+
+----
+# yast -i <path_to_rpm_package>
+----
+
+*Fedora:*
+https://apps.fedoraproject.org/packages/
+
+To install a downloaded package use yum (as root) to solve package dependencies with
+
+----
+# yum --nogpgcheck localinstall <path_to_rpm_package>
+----
+
+*Arch:*
+https://www.archlinux.org/packages/
+https://www.archlinux.org/packages/
+
+To install a downloaded package use pacman (as root) to solve package dependencies with
+
+----
+# pacman -U <path_to_arch_package>
+----
+
+*Some other package search sites:*
+
+http://pkgs.org
+
+http://rpm.pbone.net/
+
+http://www.rpmseek.com/index.html
