@@ -121,8 +121,9 @@ absent packages/dev-libs are in braces in the "no" lines at the end of the summa
 * if +X11/Intrinsic.h+ not found while make you need package *libXt-dev*, too.
 
 .. Arch:
-+
-* Download the Fvwm-Nightshade package from http://fvwm-nightshade.github.io/Fvwm-Nightshade and unpack it. * Create directory where you want to build the package and change to it
+* Download the Fvwm-Nightshade package from http://fvwm-nightshade.github.io/Fvwm-Nightshade and unpack it. 
+
+* Create directory where you want to build the package and change to it
 +
 ----
 $ mkdir -p /home/<your_user_name>/packages/fvwm
@@ -221,9 +222,8 @@ Installation of Fvwm-Nightshade
 ++++
 <table>
     <tr>
-        <td><img src="images/icons/note.png" align="middle" alt="Note" </td>
-        <td>Don't use file-roller because the tool cannot handle unix rights in zip files.
-        <p>Use unzip instead.</p></td>
+        <td><img src="images/icons/important.png" align="middle" alt="Important" </td>
+        <td>Don't use file-roller because the tool cannot handle unix rights in zip files. Use <strong>unzip</strong> instead.</td>
     </tr>
 </table>
 ++++
