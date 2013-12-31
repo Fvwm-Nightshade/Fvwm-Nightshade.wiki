@@ -40,7 +40,7 @@ Much, much work ... but for most points cornerstones are layed.
 
 If anybody has interest to help, all hands are more than welcome!!
 
-So, with these New Year's resolutions we say goodbye for this year and wish all a great year
+So, with these New Year's resolutions we say goodbye for this year and wish all a great new year
 
 ˛¸.o•°`~☻~`°•o.˛¸˛.o•°★°•o.˛¸˛.o•°`~☻~`°•o.˛   
 •(¯`•★•´¯)•╔═══╦═══╗╔╗╔═══╗╔╦╦╗•(¯`•★•´¯)•   
