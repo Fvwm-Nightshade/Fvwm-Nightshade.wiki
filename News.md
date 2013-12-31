@@ -18,6 +18,43 @@
     </tr>
 </table>
 
+### Thursday, 31st December 2013
+Hi all FNS users!
+
+Christmas is gone and 2014 is coming soon. Therefore we, the team of Fvwm-Nightshade, want to wish all of you a good and healthy new year! Hope you will stay the next months on our side to see what happens with FNS.
+
+For 2014 we have planned these targets:
+* Bugfix release **0.69**
+* New major release **0.8** with
+    * Applets and icons on the desktop
+    * Compositing (shadows and transparency)
+    * New themes and layouts
+    * Auto mounting
+    * New languages (probably Portuguese, Italian(?), Russian(?))
+    * Multi monitor support (not sure)
+* Newly designed website with more and clearly arranged information
+* A News blog to show our work with videos, pictures and code snippets
+* fvwm-pylib (Python library for FVWM)
+
+Much, much work ... but for most points cornerstones are layed.
+
+If anybody has interest to help, all hands are more than welcome!!
+
+So, with these New Year's resolutions we say goodbye for this year and wish all a great year
+
+˛¸.o•°`~☻~`°•o.˛¸˛.o•°★°•o.˛¸˛.o•°`~☻~`°•o.˛   
+•(¯`•★•´¯)•╔═══╦═══╗╔╗╔═══╗╔╦╦╗•(¯`•★•´¯)•   
+•(¯`•★•´¯)•║╔═╗║╔═╗╠╝║║╔═╗║║║║║•(¯`•★•´¯)•   
+•(¯`•★•´¯)•╚╝╔╝║║║║╠╗║╚╝╔╝║║║║║•(¯`•★•´¯)•   
+•(¯`•★•´¯)•╔═╝╔╣║║║║║║╔╗╚╗║╚╩╩╝•(¯`•★•´¯)•   
+•(¯`•★•´¯)•║║║╚╣╚═╝╠╝╚╣╚═╝║╔╦╦╗•(¯`•★•´¯)•   
+•(¯`•★•´¯)•╚═══╩═══╩══╩═══╝╚╩╩╝•(¯`•★•´¯)•   
+˛¸.o•°`~☻~`°•o.˛¸˛.o•°★°•o.˛¸˛.o•°`~☻~`°•o.˛   
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 ### Monday, 21st October 2013
 Hi all,
 
@@ -31,10 +68,6 @@ Changes of 0.6.8:
 * New set of icons for menus and internal apps to remove wm-icons dependency because this package isn't available in all distributions and of its' unscalability. Also special thanks to Alessandro Roncone who gives us the permission to use his Awoken icons (http://www.deviantart.com/art/AwOken-163570862).
 * Support for Gentoo installation. Thanks to Sebastian Luncan who creates the ebuild.
 * Right click menu for Conky clock and CPU applet in panel to restart them on error.
-
-Enjoy
-
-_Your Fvwm-Nightshade Team_
 
 The Wiki will be updated in the next days.
 [Edit:] Done.
