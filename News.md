@@ -18,6 +18,24 @@
     </tr>
 </table>
 
+### Saturday, 29th March 2014
+Hi all!
+
+We're still working on FNS and want to give a short update on what.
+
+FNS 0.8 is now in the queue and the following preparations are ongoing:
+* switching all/most tools from FvwmScript to Gtk2 and Perl. Therefore we're developing a RAD Gtk2 library to reduce the amount of work.
+* finishing the nanomoid applets.
+* create a configuration manager for the most important settings.
+
+These are the main parts. If time others could follow.
+
+**If anybody is interrested in helping you're more than welcome. It is much work and we're only two persons. So, don't be shy and write us on fvwmnightshade@gmail.com**
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 ### Thursday, 31st December 2013
 Hi all FNS users!
 
