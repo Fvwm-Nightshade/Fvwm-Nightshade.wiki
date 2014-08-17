@@ -29,9 +29,11 @@ Since March much happened with and within FNS. Have a look on the highlights:
 * Support for icons on desktop. Also for mount icons.
 * Support for shadows and transparency.
 * A new layout 'Klike' - a KDE like bottom bar
-* A wonderful new theme 'Rocken' based on Thibaut's theme (thanks for his admition :-) )
+* A wonderful new theme 'Rocken' based on Thibaut's theme - thanks for his admition :-)
 * Some optional tools like xfce4-power-manager or application launchers (grun and gmrun) for more flexibility.
 * Many bugfixes i.e. the annoying disapearing of the clock and cpu applets in the panels or the flipping of the global IconManager.
+
+Also SimpleGtk2 - the RAD library for Gtk2 GUI elements - has the most important parts implemented and can be used within a FVWM module.
 
 But the best is, presupposed we finishing FNS 0.8 in the next time, a preview spin in Tanglu, a Debian based distribution will be published!
 
