@@ -18,8 +18,32 @@
     </tr>
 </table>
 
-### Saturday, 29th March 2014
+### Sunday, 17th August 2014
 Hi all!
+
+A short sign of life from us - We're not dead and working hard on 0.8. 
+
+Since March much happened with and within FNS. Have a look on the highlights:
+* 3 Gtk themes added for a more unique look.
+* Support for hotplug mounting (i.e. usb).
+* Support for icons on desktop. Also for mount icons.
+* Support for shadows and transparency.
+* A new layout 'Klike' - a KDE like bottom bar
+* A wonderful new theme 'Rocken' based on Thibaut's theme (thanks for his admition :-) )
+* Some optional tools like xfce4-power-manager or application launchers (grun and gmrun) for more flexibility.
+* Many bugfixes i.e. the annoying disapearing of the clock and cpu applets in the panels or the flipping of the global IconManager.
+
+But the best is, presupposed we finishing FNS 0.8 in the next time, a preview spin in Tanglu, a Debian based distribution will be published!
+
+If you want to look into FNS download the current develop version. It is workable but perhaps with some minor issues from time to time ;-)
+
+Have fun!
+
+_Your Fvwm-Nightshade Team_
+
+***
+
+### Saturday, 29th March 2014
 
 We're still working on FNS and want to give a short update on what.
 
@@ -32,12 +56,9 @@ These are the main parts. If time others could follow.
 
 **If anybody is interrested in helping you're more than welcome. It is much work and we're only two persons. So, don't be shy and write us on fvwmnightshade@gmail.com**
 
-_Your Fvwm-Nightshade Team_
-
 ***
 
 ### Thursday, 31st December 2013
-Hi all FNS users!
 
 Christmas is gone and 2014 is coming soon. Therefore we, the team of Fvwm-Nightshade, want to wish all of you a good and healthy new year! Hope you will stay the next months on our side to see what happens with FNS.
 
