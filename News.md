@@ -18,6 +18,27 @@
     </tr>
 </table>
 
+### Thursday, 9th October 2014
+Hi folks,
+
+we've released the definitely last Bugfix Release 0.6.9 of the 0.6 branch. The next milestone will be our 0.8 release with many improvements.
+
+Here are the changes of 0.6.9:
+
+* Update fvwm-menu-desktop2, FvwmForm-MultiMenuHelp2 and their French and Spanish translation to last upstream changes.
+* Fix colorset bug in Air, Ambience and Tribal which ends up in an empty FvwmIdent (thanks for the patches from bstrik :-) ).
+* Fix bug in fns-start-programs that comments (with # infront) creating errors
+* Add CTRL + left Windows key anywhere to open Desktop menu.
+* Fix bugs in FuncWriteInfoStoreToFileAndSet and FuncWriteSetEnvToFileAndSet that strings with space get cut and therefore .settings get corrupted.
+* Exchange blutooth-applet with bluemon-applet because it doesn't exist in Gnome3 anymore.
+* Add support for hald, upower and systemd to FuncSuspend/FuncHibernate
+
+Best,
+
+_Your Fvwm-Nightshade Team_
+
+***
+
 ### Sunday, 17th August 2014
 Hi all!
 
