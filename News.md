@@ -18,6 +18,24 @@
     </tr>
 </table>
 
+### Thursday, 11th December 2014
+Hi!
+
+Done the first commits for graphical tools for FNS 0.8 in branch gtk_configs \o/ 
+
+It isn't completelly workable but each tool is fully functional. Also as a FVWM module ^^
+
+The next step is to implement them in FNS. Updating the Makefile for proper installation will follow.
+
+It goes forward!!
+
+Best,
+Thomas
+
+_Your Fvwm-Nightshader_
+
+***
+
 ### Thursday, 9th October 2014
 Hi folks,
 
