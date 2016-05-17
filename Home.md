@@ -1,4 +1,6 @@
-<p> </p>
+<p> <br> </p>
+**THIS WIKI IS OUTDATED! PLEASE USE THE DOCUMENTATION ON THE NEW [FVWM-NIGHTSHADE WEBSITE](http://fvwm-nightshade.github.io/Fvwm-Nightshade/). THANKS.**
+<p> <br> </p>
 <table width="100%">
     <tr>
         <td><img src="wiki/images/icons/home.png" align="absmiddle" alt="Home"><a href="wiki/Home" title="Home"><strong>  Home</strong>
